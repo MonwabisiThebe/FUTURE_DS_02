@@ -1,127 +1,85 @@
 # Customer Retention & Churn Analysis
 
-## Project Overview
+Analysis of 7,043 telecom customers to find out who leaves, why, and who is most at risk, plus a churn prediction model that ranks customers by risk so a retention team knows where to act first.
 
-This project analyzes customer churn behavior using a telecom subscription dataset to identify key drivers of customer attrition and uncover opportunities to improve retention.
+**Headline finding:** 26.5% of customers churned. A logistic regression model ranks churn risk with a ROC-AUC of 0.84. The 20% of customers it rates riskiest churn at 66% and contain half of all churners.
 
-The analysis focuses on understanding who is churning, why they are leaving, and what actions a business can take to reduce churn and improve customer lifetime value.
+![Churn rate by customer segment](figures/churn_rates_by_segment.png)
 
----
+## Key findings
 
-## Objective
+| Segment | Churn rate |
+| --- | --- |
+| All customers | 26.5% (1,869 of 7,043) |
+| Month-to-month vs two-year contract | 43% vs 3% |
+| First year (0–12 months) vs 49–72 months | 47% vs 10% |
+| Fibre optic vs DSL | 42% vs 19% |
+| Electronic cheque vs automatic card payment | 45% vs 15% |
+| No tech support vs tech support | 42% vs 15% |
 
-- Identify customer churn patterns  
-- Analyze key factors influencing churn  
-- Understand customer lifetime behavior  
-- Provide actionable recommendations to improve retention  
+Churned customers stayed 18 months on average (vs 38 for those who stayed) and paid more per month ($74 vs $61).
 
----
+## Churn prediction model
 
-## Tools & Technologies
+| Model | Test ROC-AUC | 5-fold CV ROC-AUC |
+| --- | --- | --- |
+| Logistic regression (class-weighted) | 0.842 | 0.845 ± 0.013 |
+| Gradient boosting | 0.844 | 0.846 ± 0.011 |
 
-- Python  
-- Pandas (data cleaning and analysis)  
-- Matplotlib and Seaborn (data visualization)  
-- Jupyter Notebook  
+- Both models perform about the same, so **logistic regression was chosen** because it is simpler and easier to explain.
+- At a 0.5 threshold it catches **78% of churners** (recall), with precision of 0.51.
+- Permutation importance shows the main drivers are **tenure, internet service, contract type and monthly charges**.
+- **Targeting:** the top 20% of customers by predicted risk churn at 66% and contain 50% of all churners in the test set.
 
----
+| ROC curve | Churn drivers |
+| --- | --- |
+| ![ROC curve](figures/roc_curve.png) | ![Churn drivers](figures/churn_drivers.png) |
 
-## Dataset
+## Recommendations
 
-**Dataset:** Telco Customer Churn Dataset  
+1. **Move month-to-month customers onto contracts** with discounts or perks; two-year customers churn at only 3%.
+2. **Invest in the first year:** improve onboarding, since nearly half of first-year customers leave.
+3. **Investigate fibre optic quality and pricing:** fibre churn is more than double DSL's.
+4. **Push automatic payments** over electronic cheques.
+5. **Bundle tech support** into high-risk plans.
+6. **Score customers monthly** and target the riskiest 20% with retention offers.
 
-The dataset includes:
+## Method
 
-- Demographics (gender, senior citizen, dependents)  
-- Subscription details (contract type, services)  
-- Financial data (monthly charges, total charges)  
-- Customer tenure  
-- Churn status  
+1. **Cleaning:** the 11 blank `TotalCharges` values all belong to customers with 0 months of tenure, so they were set to 0 instead of being dropped.
+2. **Segment analysis:** churn *rates* by contract, tenure, internet service, payment method, tech support and billing. Rates are used rather than counts, which mislead when groups differ in size.
+3. **Modelling:** stratified 80/20 train/test split; logistic regression (scaled numeric features, one-hot categoricals, balanced class weights) compared with gradient boosting; evaluated with test ROC-AUC and 5-fold cross-validation.
+4. **Interpretation:** permutation importance on the test set and churn rate by risk decile.
 
----
+## Repository structure
 
-## Data Preparation
+```
+FUTURE_DS_02/
+├── TASK2.ipynb                                   # full analysis and models (runs top to bottom)
+├── data/WA_Fn-UseC_-Telco-Customer-Churn.csv     # IBM Telco Customer Churn dataset
+├── figures/                                      # charts saved by the notebook
+├── requirements.txt
+└── README.md
+```
 
-- Converted `TotalCharges` to numeric format  
-- Handled missing values by removing incomplete records  
-- Verified dataset structure and data types  
+## How to run
 
----
+```bash
+pip install -r requirements.txt
+jupyter notebook TASK2.ipynb
+```
 
-## Key Analysis & Insights
+## Limitations
 
-### Overall Churn Rate
-Approximately **26%** of customers have churned.  
-This indicates a significant retention challenge.
+- The data is a single snapshot, so the model identifies who *has* churned rather than forecasting churn over time.
+- Findings are associations, not causes.
+- The 0.5 threshold is a default; in practice it should be set from the cost of a retention offer versus a lost customer.
 
----
+## Tools
 
-### Contract Type Impact
-- Month-to-month customers have the highest churn (~43%)  
-- Long-term contracts show significantly lower churn  
-
-Customers without long-term commitment are more likely to leave.
-
----
-
-### Customer Tenure (Lifetime)
-Customers with low tenure churn the most.  
-Early-stage customers are at the highest risk.
-
----
-
-### Monthly Charges Impact
-Higher monthly charges are associated with higher churn.  
-This suggests price sensitivity or perceived low value.
-
----
-
-### Service Type (Internet)
-Fiber optic customers show higher churn rates.  
-This may indicate dissatisfaction despite being a premium service.
-
----
-
-### Payment Method Behavior
-Customers using electronic check have higher churn.  
-This may indicate lower engagement or friction in the payment process.
-
----
-
-### Churn Risk Segmentation
-High-risk customers typically have:
-- Low tenure  
-- High monthly charges  
-
-These customers require immediate attention.
-
----
-
-## Deliverables
-
-- Jupyter Notebook with full analysis (`TASK2.ipynb`)  
-- Visualizations highlighting churn patterns  
-- Business insights and recommendations  
-
----
-
-## Business Recommendations
-
-- Encourage long-term contracts through incentives and discounts  
-- Improve onboarding experience for new customers  
-- Review pricing strategies for high-charge segments  
-- Improve service quality for high-risk customer groups  
-- Optimize payment methods to enhance customer experience  
-
----
-
-## Conclusion
-
-This analysis demonstrates how customer data can be used to identify churn drivers and inform retention strategies. By focusing on high-risk segments and improving customer experience, businesses can reduce churn and increase long-term profitability.
-
----
+Python, Pandas, scikit-learn, Matplotlib, Seaborn, Jupyter Notebook
 
 ## Author
 
-**Monwabisi Thebe**  
-Data Science & Analytics Intern
+**Monwabisi Thebe** · Data Science & Analytics Intern, Future Interns (April–May 2026)
+[GitHub](https://github.com/MonwabisiThebe) · [LinkedIn](https://www.linkedin.com/in/monwabisi-thebe)
