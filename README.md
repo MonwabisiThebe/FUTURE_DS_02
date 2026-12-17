@@ -1,85 +1,96 @@
-# Customer Retention & Churn Analysis
+# Customer Churn Prediction & Retention Strategy
 
-Analysis of 7,043 telecom customers to find out who leaves, why, and who is most at risk, plus a churn prediction model that ranks customers by risk so a retention team knows where to act first.
+An end-to-end churn project on 7,043 telecom customers (IBM Telco dataset). It goes from understanding churn to a calibrated, explainable model, and then to a **profit-based decision about which customers to target with retention offers**, ending in a ranked call list with reasons for each customer.
 
-**Headline finding:** 26.5% of customers churned. A logistic regression model ranks churn risk with a ROC-AUC of 0.84. The 20% of customers it rates riskiest churn at 66% and contain half of all churners.
+> Started as a churn analysis during my Future Interns Data Science & Analytics internship (April–May 2026) and extended afterwards into survival analysis, model selection, campaign economics and a tested Python package.
 
-![Churn rate by customer segment](figures/churn_rates_by_segment.png)
+## Results at a glance
 
-## Key findings
-
-| Segment | Churn rate |
+| Question | Result |
 | --- | --- |
-| All customers | 26.5% (1,869 of 7,043) |
-| Month-to-month vs two-year contract | 43% vs 3% |
-| First year (0–12 months) vs 49–72 months | 47% vs 10% |
-| Fibre optic vs DSL | 42% vs 19% |
-| Electronic cheque vs automatic card payment | 45% vs 15% |
-| No tech support vs tech support | 42% vs 15% |
+| How big is churn? | 26.5% of customers (1,869 of 7,043) |
+| How long do customers stay? | Only **70%** of month-to-month customers are still active after 12 months; one- and two-year customers stay over **97%** after 24 months (Kaplan–Meier) |
+| How well can churn be predicted? | Logistic regression, test **ROC-AUC 0.851**, PR-AUC 0.664, well calibrated (Brier 0.134); slightly better than gradient boosting |
+| Who should get a retention offer? | Customers above the **break-even churn probability of 0.21** |
+| What is model targeting worth? | **\$61.8k** net value on 1,761 test customers, against \$38.4k for offering everyone (+61%), and never worse in any of 9 stress-tested scenarios |
+| Output | `reports/retention_targets.csv`: 1,724 active customers ranked by expected value, each with their top 3 reasons |
 
-Churned customers stayed 18 months on average (vs 38 for those who stayed) and paid more per month ($74 vs $61).
+![Campaign value by threshold](reports/figures/campaign_value_curve.png)
 
-## Churn prediction model
+## Approach
 
-| Model | Test ROC-AUC | 5-fold CV ROC-AUC |
-| --- | --- | --- |
-| Logistic regression (class-weighted) | 0.842 | 0.845 ± 0.013 |
-| Gradient boosting | 0.844 | 0.846 ± 0.011 |
+### 1. Churn analysis ([notebook 1](notebooks/01_churn_analysis.ipynb))
+- Churn rates by contract, tenure, internet service, payment method, tech support and billing (rates, not counts).
+- **Survival analysis:** Kaplan–Meier curves (implemented from scratch in `src/churn/survival.py`) handle customers who are still active properly, instead of just averaging their tenure.
 
-- Both models perform about the same, so **logistic regression was chosen** because it is simpler and easier to explain.
-- At a 0.5 threshold it catches **78% of churners** (recall), with precision of 0.51.
-- Permutation importance shows the main drivers are **tenure, internet service, contract type and monthly charges**.
-- **Targeting:** the top 20% of customers by predicted risk churn at 66% and contain 50% of all churners in the test set.
+![Survival by contract](reports/figures/survival_by_contract.png)
 
-| ROC curve | Churn drivers |
-| --- | --- |
-| ![ROC curve](figures/roc_curve.png) | ![Churn drivers](figures/churn_drivers.png) |
+### 2. Churn model ([notebook 2](notebooks/02_churn_model.ipynb))
+- 75/25 stratified split. Hyperparameters tuned with 5-fold cross-validation on the training set only; the test set is used once.
+- **Logistic regression** on log(1 + tenure) and the categorical columns. The charge columns are left out because they duplicate the services chosen, and removing them *raised* CV ROC-AUC from 0.845 to 0.850 and made the coefficients readable.
+- Compared with **gradient boosting** on every feature. Both are calibrated, and logistic regression is chosen as equally accurate and explainable.
+- **Reason codes:** each customer's log-odds are split into per-column contributions relative to the average customer. A unit test checks that they add up exactly to the prediction.
+
+| Model | CV ROC-AUC | Test ROC-AUC | Test PR-AUC | Brier score |
+| --- | --- | --- | --- | --- |
+| **Logistic regression** | 0.850 | **0.851** | **0.664** | **0.134** |
+| Gradient boosting | 0.848 | 0.846 | 0.656 | 0.135 |
+
+![Model evaluation](reports/figures/model_evaluation.png)
+
+### 3. Retention strategy ([notebook 3](notebooks/03_retention_strategy.ipynb))
+- **Assumptions**, all adjustable in `src/churn/economics.py`: an offer costs 0.75 × the monthly charge, it saves 30% of would-be churners, and a saved customer is worth 12 months of revenue.
+- **Decision rule:** target when p × 0.30 × 12 > 0.75, i.e. **p > 0.21**. The theoretical threshold matches the best threshold found on the test set (0.19), which confirms that the probabilities are calibrated.
+- **Stress test:** across success rates of 20–40% and customer values of 6–24 months, model targeting beats or matches targeting everyone in every case, and stays positive where blanket campaigns lose money.
 
 ## Recommendations
 
-1. **Move month-to-month customers onto contracts** with discounts or perks; two-year customers churn at only 3%.
-2. **Invest in the first year:** improve onboarding, since nearly half of first-year customers leave.
-3. **Investigate fibre optic quality and pricing:** fibre churn is more than double DSL's.
-4. **Push automatic payments** over electronic cheques.
-5. **Bundle tech support** into high-risk plans.
-6. **Score customers monthly** and target the riskiest 20% with retention offers.
-
-## Method
-
-1. **Cleaning:** the 11 blank `TotalCharges` values all belong to customers with 0 months of tenure, so they were set to 0 instead of being dropped.
-2. **Segment analysis:** churn *rates* by contract, tenure, internet service, payment method, tech support and billing. Rates are used rather than counts, which mislead when groups differ in size.
-3. **Modelling:** stratified 80/20 train/test split; logistic regression (scaled numeric features, one-hot categoricals, balanced class weights) compared with gradient boosting; evaluated with test ROC-AUC and 5-fold cross-validation.
-4. **Interpretation:** permutation importance on the test set and churn rate by risk decile.
+1. **Target by expected value:** offer retention to customers above the break-even probability, not a fixed "top X%".
+2. **Lead with contract upgrades:** 89% of targeted customers are on month-to-month contracts.
+3. **Run the first campaign as a randomised test** to measure the real offer success rate.
+4. **Re-score customers monthly** with the pipeline.
 
 ## Repository structure
 
 ```
 FUTURE_DS_02/
-├── TASK2.ipynb                                   # full analysis and models (runs top to bottom)
-├── data/WA_Fn-UseC_-Telco-Customer-Churn.csv     # IBM Telco Customer Churn dataset
-├── figures/                                      # charts saved by the notebook
-├── requirements.txt
-└── README.md
+├── data/WA_Fn-UseC_-Telco-Customer-Churn.csv
+├── src/churn/
+│   ├── data.py          # loading and cleaning
+│   ├── modeling.py      # model searches, evaluation, reason codes
+│   ├── survival.py      # Kaplan–Meier from scratch
+│   ├── economics.py     # campaign value, break-even probability
+│   └── scoring.py       # ranked retention target list
+├── notebooks/
+│   ├── 01_churn_analysis.ipynb      # segments + survival (internship work, extended)
+│   ├── 02_churn_model.ipynb
+│   └── 03_retention_strategy.ipynb
+├── scripts/run_pipeline.py          # train, select, evaluate, size campaign, score customers
+├── tests/test_project.py            # data, calibration, reason codes, economics, survival
+├── reports/                         # metrics.json, retention_targets.csv, figures
+└── requirements.txt
 ```
 
 ## How to run
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook TASK2.ipynb
+python -m pytest tests            # 8 tests
+python scripts/run_pipeline.py    # writes reports/ and models/
+jupyter notebook notebooks/       # run the notebooks in order
 ```
 
 ## Limitations
 
-- The data is a single snapshot, so the model identifies who *has* churned rather than forecasting churn over time.
-- Findings are associations, not causes.
-- The 0.5 threshold is a default; in practice it should be set from the cost of a retention offer versus a lost customer.
+- The data is a single snapshot: the model learns who *has* churned, not who will churn next month. A production version would use monthly snapshots and validate forward in time.
+- Offer cost, success rate and customer value are assumptions, which is why they are stress-tested. Real values should come from finance and a pilot campaign.
+- The model finds associations, not causes.
 
 ## Tools
 
-Python, Pandas, scikit-learn, Matplotlib, Seaborn, Jupyter Notebook
+Python · Pandas · NumPy · scikit-learn · Matplotlib · Seaborn · pytest · Jupyter
 
 ## Author
 
-**Monwabisi Thebe** · Data Science & Analytics Intern, Future Interns (April–May 2026)
+**Monwabisi Thebe** · BSc Computer Science & Mathematics, University of Fort Hare
 [GitHub](https://github.com/MonwabisiThebe) · [LinkedIn](https://www.linkedin.com/in/monwabisi-thebe)

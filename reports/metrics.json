@@ -1,0 +1,39 @@
+{
+  "models": {
+    "Logistic regression": {
+      "cv_roc_auc": 0.8496,
+      "best_params": {
+        "model__C": 0.1
+      },
+      "ROC-AUC": 0.851,
+      "PR-AUC": 0.6636,
+      "Brier score": 0.1336
+    },
+    "Gradient boosting": {
+      "cv_roc_auc": 0.8475,
+      "best_params": {
+        "model__learning_rate": 0.1,
+        "model__max_depth": 2,
+        "model__max_iter": 100
+      },
+      "ROC-AUC": 0.8464,
+      "PR-AUC": 0.6555,
+      "Brier score": 0.1354
+    }
+  },
+  "chosen_model": "Logistic regression",
+  "economics": {
+    "assumptions": {
+      "offer_months": 0.75,
+      "success_rate": 0.3,
+      "value_months": 12.0
+    },
+    "breakeven_probability": 0.2083,
+    "test_customers": 1761,
+    "net_value_target_by_model": 61756.92,
+    "net_value_target_everyone": 38377.51,
+    "share_targeted_by_model": 0.4634
+  },
+  "active_customers": 5174,
+  "active_customers_targeted": 1724
+}
