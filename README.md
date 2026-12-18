@@ -17,6 +17,18 @@ An end-to-end churn project on 7,043 telecom customers (IBM Telco dataset). It g
 
 ![Campaign value by threshold](reports/figures/campaign_value_curve.png)
 
+## Interactive dashboard
+
+`streamlit_app.py` puts the model in the hands of a retention team:
+
+- **Churn overview:** churn rate and Kaplan–Meier survival curves broken down by contract, internet service, payment method, support and more.
+- **Customer risk lookup:** pick any active customer to see their churn probability, what drives it, and a **what-if** showing how a contract change would move their risk.
+- **Campaign planner:** set the offer cost, success rate and customer value with sliders. The dashboard recomputes the break-even probability, who to target, the expected value and the budget, checks the strategy on held-out customers, and lets you download the target list as a CSV.
+
+```bash
+streamlit run streamlit_app.py
+```
+
 ## Approach
 
 ### 1. Churn analysis ([notebook 1](notebooks/01_churn_analysis.ipynb))
@@ -65,18 +77,21 @@ FUTURE_DS_02/
 │   ├── 01_churn_analysis.ipynb      # segments + survival (internship work, extended)
 │   ├── 02_churn_model.ipynb
 │   └── 03_retention_strategy.ipynb
+├── streamlit_app.py                 # interactive dashboard
 ├── scripts/run_pipeline.py          # train, select, evaluate, size campaign, score customers
-├── tests/test_project.py            # data, calibration, reason codes, economics, survival
+├── tests/                           # data, calibration, reason codes, economics, survival, dashboard
 ├── reports/                         # metrics.json, retention_targets.csv, figures
-└── requirements.txt
+├── requirements.txt                 # runtime (also used by Streamlit Community Cloud)
+└── requirements-dev.txt             # + pytest, jupyter
 ```
 
 ## How to run
 
 ```bash
-pip install -r requirements.txt
-python -m pytest tests            # 8 tests
+pip install -r requirements-dev.txt
+python -m pytest tests            # 11 tests (3 dashboard tests need Streamlit)
 python scripts/run_pipeline.py    # writes reports/ and models/
+streamlit run streamlit_app.py    # dashboard
 jupyter notebook notebooks/       # run the notebooks in order
 ```
 
@@ -88,7 +103,7 @@ jupyter notebook notebooks/       # run the notebooks in order
 
 ## Tools
 
-Python · Pandas · NumPy · scikit-learn · Matplotlib · Seaborn · pytest · Jupyter
+Python · Pandas · NumPy · scikit-learn · Matplotlib · Seaborn · Streamlit · pytest · Jupyter
 
 ## Author
 
