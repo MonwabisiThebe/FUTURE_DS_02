@@ -85,7 +85,7 @@ def column_contributions(model: Pipeline, X: pd.DataFrame) -> pd.DataFrame:
 
 def _describe(column: str, value) -> str:
     if column == "tenure":
-        return f"tenure {value:.0f} months"
+        return f"tenure {value:.0f} month" + ("" if value == 1 else "s")
     if column == "SeniorCitizen":
         return "senior citizen" if value == 1 else "not a senior citizen"
     return f"{column}: {value}"

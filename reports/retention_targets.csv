@@ -1,15 +1,15 @@
 customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons,contract,tenure_months
 5150-ITWWB,0.89,94.85,232.79,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
-1393-IMKZG,0.851,95.85,221.63,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+1393-IMKZG,0.851,95.85,221.63,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 4929-XIHVW,0.837,95.5,216.29,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
-7577-SWIFR,0.881,89.25,216.23,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
-1941-HOSAM,0.87,90.1,214.64,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+7577-SWIFR,0.881,89.25,216.23,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+1941-HOSAM,0.87,90.1,214.64,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 4927-WWOOZ,0.86,91.45,214.52,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
-4273-MBHYA,0.869,89.35,212.58,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+4273-MBHYA,0.869,89.35,212.58,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 6350-XFYGW,0.83,94.75,211.98,tenure 4 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,4
 7398-SKNQZ,0.828,94.9,211.72,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
 2081-VEYEH,0.753,107.95,211.61,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
-4912-PIGUY,0.889,84.6,207.29,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+4912-PIGUY,0.889,84.6,207.29,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 6734-GMPVK,0.755,105.3,207.24,tenure 5 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,5
 5760-IFJOZ,0.738,107.95,205.93,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
 2545-EBUPK,0.883,84.05,204.1,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
@@ -18,11 +18,11 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 8161-QYMTT,0.797,94.1,199.41,tenure 7 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,7
 3489-HHPFY,0.86,84.05,197.18,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
 4132-KALRO,0.743,100.85,194.01,tenure 4 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,4
-1628-BIZYP,0.829,85.0,189.99,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+1628-BIZYP,0.829,85.0,189.99,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 6630-UJZMY,0.841,83.25,189.67,tenure 4 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,4
 3320-VEOYC,0.757,95.6,188.68,Contract: Month-to-month; InternetService: Fiber optic; tenure 14 months,Month-to-month,14
 4847-TAJYI,0.793,89.35,187.95,tenure 6 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,6
-7439-DKZTW,0.844,80.55,184.45,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+7439-DKZTW,0.844,80.55,184.45,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 0916-QOFDP,0.741,95.8,183.78,Contract: Month-to-month; InternetService: Fiber optic; tenure 14 months,Month-to-month,14
 2984-AFWNC,0.741,95.4,183.06,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
 7145-FEJWU,0.691,105.3,182.85,Contract: Month-to-month; InternetService: Fiber optic; tenure 12 months,Month-to-month,12
@@ -30,7 +30,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 0187-QSXOE,0.778,89.0,182.38,tenure 7 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,7
 4060-LDNLU,0.735,96.2,182.31,tenure 7 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,7
 4115-NZRKS,0.776,89.15,182.28,tenure 7 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,7
-2018-QKYGT,0.832,81.05,181.97,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+2018-QKYGT,0.832,81.05,181.97,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 2754-SDJRD,0.71,100.15,180.83,tenure 8 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,8
 7225-CBZPL,0.737,94.8,180.46,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,17
 6969-MVBAI,0.761,90.1,179.2,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
@@ -41,8 +41,8 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 3452-GWUIN,0.726,94.95,177.08,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,19
 8622-ZLFKO,0.748,90.75,176.46,tenure 6 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,6
 5995-SNNEW,0.673,104.45,174.64,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,23
-0021-IKXGC,0.881,72.1,174.55,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
-1452-VOQCH,0.853,75.1,174.23,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+0021-IKXGC,0.881,72.1,174.55,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+1452-VOQCH,0.853,75.1,174.23,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 8739-XNIKG,0.783,84.0,173.82,tenure 5 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,5
 9290-SHCMB,0.703,96.85,172.35,Contract: Month-to-month; InternetService: Fiber optic; tenure 13 months,Month-to-month,13
 6407-UTSLV,0.779,83.8,172.02,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
@@ -53,7 +53,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 0365-BZUWY,0.67,102.55,170.36,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,17
 5091-HFAZW,0.726,91.15,169.92,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
 4566-NECEV,0.695,96.55,169.17,tenure 5 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,5
-8775-ERLNB,0.84,74.3,168.99,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+8775-ERLNB,0.84,74.3,168.99,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 4445-ZJNMU,0.677,99.3,167.46,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 8087-LGYHQ,0.703,94.05,167.37,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 3422-GALYP,0.792,79.45,167.07,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
@@ -61,19 +61,19 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 4853-OITSN,0.728,89.15,166.62,tenure 5 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,5
 9547-ITEFG,0.659,102.6,166.29,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 4298-OYIFC,0.652,103.45,165.28,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,15
-2254-DLXRI,0.781,79.15,163.24,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+2254-DLXRI,0.781,79.15,163.24,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 6357-JJPQT,0.77,80.5,162.9,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
 2789-HQBOU,0.769,80.35,162.09,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
 3096-GKWEB,0.683,94.75,162.07,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,18
 4395-PZMSN,0.732,85.55,161.36,tenure 5 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,5
-3878-AVSOQ,0.837,71.25,161.15,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+3878-AVSOQ,0.837,71.25,161.15,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 8242-SOQUO,0.734,84.7,160.35,tenure 5 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,5
 1960-UYCNN,0.676,95.25,160.19,Contract: Month-to-month; tenure 10 months; InternetService: Fiber optic,Month-to-month,10
 3001-UNBTL,0.634,103.95,159.31,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,29
 9957-YODKZ,0.754,80.8,158.78,tenure 6 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,6
-9605-WGJVW,0.837,70.2,158.78,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+9605-WGJVW,0.837,70.2,158.78,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 3191-CSNMG,0.752,80.7,157.85,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
-9603-OAIHC,0.834,70.05,157.68,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+9603-OAIHC,0.834,70.05,157.68,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 2107-FBPTK,0.629,104.1,157.66,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,30
 2880-FPNAE,0.797,74.2,157.26,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
 1197-BVMVG,0.792,74.45,156.4,tenure 4 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,4
@@ -100,14 +100,14 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 5339-PXDVH,0.674,90.65,151.85,tenure 4 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,4
 9279-CJEOJ,0.65,95.4,151.53,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,21
 3295-YVUSR,0.786,72.6,151.03,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
-1640-PLFMP,0.804,70.25,150.64,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+1640-PLFMP,0.804,70.25,150.64,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 3420-YJLQT,0.734,79.55,150.43,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
 6229-LSCKB,0.732,79.7,150.3,tenure 6 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,6
-7465-ZZRVX,0.801,70.35,149.98,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+7465-ZZRVX,0.801,70.35,149.98,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 5947-SGKCL,0.604,105.35,149.94,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,15
 5348-CAGXB,0.673,89.55,149.91,Contract: Month-to-month; InternetService: Fiber optic; tenure 12 months,Month-to-month,12
 5382-SOYZL,0.646,95.1,149.9,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,22
-5542-TBBWB,0.801,69.9,149.02,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+5542-TBBWB,0.801,69.9,149.02,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 4749-OJKQU,0.753,75.65,148.32,tenure 4 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,4
 7392-YYPYJ,0.618,100.65,148.3,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,22
 9050-IKDZA,0.713,81.5,148.08,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
@@ -116,7 +116,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 9799-CAYJJ,0.797,69.3,146.9,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
 6137-NICCO,0.642,94.05,146.89,tenure 6 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,6
 2985-FMWYF,0.644,93.5,146.68,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,23
-5043-TRZWM,0.747,75.55,146.57,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+5043-TRZWM,0.747,75.55,146.57,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 0139-IVFJG,0.658,90.35,146.36,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
 2657-VPXTA,0.666,88.85,146.25,Contract: Month-to-month; tenure 10 months; InternetService: Fiber optic,Month-to-month,10
 6856-RAURS,0.751,74.9,146.22,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
@@ -124,7 +124,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 4884-ZTHVF,0.673,87.1,145.74,tenure 8 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,8
 7858-GTZSP,0.676,86.55,145.73,Contract: Month-to-month; InternetService: Fiber optic; tenure 12 months,Month-to-month,12
 7994-UYIVZ,0.679,85.65,145.06,tenure 8 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,8
-8309-IEYJD,0.777,70.6,144.64,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+8309-IEYJD,0.777,70.6,144.64,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 2371-JQHZZ,0.639,93.0,144.18,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,24
 5937-EORGB,0.623,96.5,144.09,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,15
 9360-OMDZZ,0.632,94.1,143.61,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,24
@@ -143,7 +143,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 9741-YLNTD,0.649,87.95,139.49,tenure 6 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,6
 4123-DVHPH,0.648,88.05,139.48,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 7321-VGNKU,0.759,70.35,139.43,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
-2424-WVHPL,0.726,74.7,139.29,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+2424-WVHPL,0.726,74.7,139.29,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 3370-HXOPH,0.717,76.1,139.23,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
 4770-UEZOX,0.726,74.75,139.22,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
 6116-RFVHN,0.591,100.45,138.56,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,34
@@ -160,7 +160,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 8035-PWSEV,0.634,89.25,136.91,tenure 6 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,6
 4482-EWFMI,0.754,69.7,136.8,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
 0480-BIXDE,0.601,96.8,136.75,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,19
-9840-EFJQB,0.719,74.35,136.7,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+9840-EFJQB,0.719,74.35,136.7,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 6198-RTPMF,0.618,92.6,136.66,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,17
 8118-TJAFG,0.581,101.5,136.05,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 2897-DOVND,0.749,69.8,135.97,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
@@ -170,13 +170,13 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 1751-NCDLI,0.588,98.85,135.2,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,46
 7315-WYOAW,0.581,100.75,135.12,Contract: Month-to-month; InternetService: Fiber optic; tenure 13 months,Month-to-month,13
 7823-JSOAG,0.712,74.5,135.12,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
-2262-SLNVK,0.743,70.1,134.98,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
-5032-MIYKT,0.737,70.7,134.47,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+2262-SLNVK,0.743,70.1,134.98,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+5032-MIYKT,0.737,70.7,134.47,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 0771-WLCLA,0.538,112.95,134.09,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,16
-9617-INGJY,0.732,70.6,133.2,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+9617-INGJY,0.732,70.6,133.2,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 5119-NZPTV,0.731,70.1,131.83,tenure 2 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,2
 8800-JOOCF,0.644,84.05,131.73,Contract: Month-to-month; InternetService: Fiber optic; tenure 12 months,Month-to-month,12
-0817-HSUSE,0.692,75.5,131.48,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+0817-HSUSE,0.692,75.5,131.48,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 6507-ZJSUR,0.612,90.45,131.43,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,23
 8875-AKBYH,0.64,84.35,131.17,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,20
 7044-YAACC,0.726,70.2,130.94,tenure 4 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,4
@@ -189,18 +189,18 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 7714-YXSMB,0.567,100.5,129.62,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,26
 0840-DFEZH,0.684,75.35,129.12,tenure 7 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,7
 6860-YRJZP,0.693,74.05,129.1,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
-2920-RNCEZ,0.72,69.95,128.74,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+2920-RNCEZ,0.72,69.95,128.74,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 4854-CIDCF,0.691,73.85,128.26,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
 1212-GLHMD,0.622,86.05,128.08,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
 3411-WLRSQ,0.685,74.6,127.97,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
 4716-HHKQH,0.54,107.05,127.86,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,20
 9314-IJWSQ,0.626,84.8,127.63,Contract: Month-to-month; InternetService: Fiber optic; tenure 14 months,Month-to-month,14
 9633-XQABV,0.713,70.25,127.58,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
-1746-TGTWV,0.679,75.35,127.56,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+1746-TGTWV,0.679,75.35,127.56,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 6077-BDPXA,0.713,70.15,127.4,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
 2674-MIAHT,0.648,80.3,127.01,tenure 4 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,4
 7245-NIIWQ,0.713,69.85,126.85,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
-8687-BAFGU,0.68,74.0,125.66,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+8687-BAFGU,0.68,74.0,125.66,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 7426-RHZGU,0.572,95.9,125.6,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 7748-UMTRK,0.552,101.3,125.46,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,30
 5288-AHOUP,0.652,78.5,125.32,Contract: Month-to-month; InternetService: Fiber optic; tenure 11 months,Month-to-month,11
@@ -208,7 +208,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 7363-QTBIW,0.643,79.75,124.76,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 0396-YCHWO,0.571,95.4,124.64,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,36
 8709-KRDVL,0.554,100.0,124.54,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,33
-2468-SJFLM,0.673,74.3,124.18,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+2468-SJFLM,0.673,74.3,124.18,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 6918-UMQCG,0.638,80.2,124.18,tenure 5 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,5
 3199-XGZCY,0.666,75.25,123.88,tenure 8 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,8
 2799-ARNLO,0.704,69.35,123.74,tenure 5 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,5
@@ -245,7 +245,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 9971-ZWPBF,0.507,108.9,117.08,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,34
 8059-UDZFY,0.517,105.35,117.02,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,33
 2325-NBPZG,0.643,74.55,116.62,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
-8040-MNRTF,0.664,71.1,116.57,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+8040-MNRTF,0.664,71.1,116.57,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 3644-QXEHN,0.541,97.0,116.16,Contract: Month-to-month; InternetService: Fiber optic; tenure 13 months,Month-to-month,13
 6088-BXMRG,0.534,98.85,115.9,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,32
 7928-VJYAB,0.563,90.6,115.79,Contract: Month-to-month; InternetService: Fiber optic; tenure 11 months,Month-to-month,11
@@ -275,13 +275,13 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 2786-GCDPI,0.501,104.95,110.5,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,50
 1508-DFXCU,0.583,81.45,109.86,Contract: Month-to-month; InternetService: Fiber optic; tenure 12 months,Month-to-month,12
 6496-JDSSB,0.59,80.0,109.8,tenure 8 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,8
-2792-LSHWX,0.574,83.4,109.75,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+2792-LSHWX,0.574,83.4,109.75,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 0848-ZGQIJ,0.53,94.65,109.69,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,16
 4059-IIEBK,0.596,78.55,109.69,tenure 7 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,7
 9054-FOWNV,0.551,88.75,109.63,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,22
 4647-MUZON,0.525,95.95,109.54,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,18
 5399-ZIMKF,0.616,74.65,109.43,tenure 5 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,5
-1866-OBPNR,0.616,74.6,109.37,tenure 1 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
+1866-OBPNR,0.616,74.6,109.37,tenure 1 month; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,1
 8873-GLDMH,0.62,73.85,109.35,tenure 6 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,6
 3223-DWFIO,0.645,69.35,109.13,tenure 4 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,4
 3384-CTMSF,0.499,104.1,108.99,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,47
@@ -320,7 +320,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 1013-QCWAM,0.494,100.8,103.8,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,66
 1608-GMEWB,0.515,93.9,103.74,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,45
 4238-JSSWH,0.491,102.05,103.66,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,35
-6260-ONULR,0.667,62.8,103.62,tenure 1 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,1
+6260-ONULR,0.667,62.8,103.62,tenure 1 month; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,1
 5934-RMPOV,0.547,84.75,103.42,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,22
 4559-UWIHT,0.556,82.65,103.38,Contract: Month-to-month; InternetService: Fiber optic; tenure 14 months,Month-to-month,14
 3211-AAPKX,0.5,98.55,103.35,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,20
@@ -361,7 +361,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 7326-RIGQZ,0.594,69.8,96.79,tenure 6 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,6
 6377-WHAOX,0.461,106.15,96.66,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,60
 3853-LYGAM,0.488,95.65,96.22,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,17
-9822-OAOVB,0.689,55.45,95.96,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+9822-OAOVB,0.689,55.45,95.96,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 8224-DWCKX,0.569,73.3,95.21,Contract: Month-to-month; InternetService: Fiber optic; tenure 12 months,Month-to-month,12
 3312-UUMZW,0.476,98.85,95.17,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,32
 6175-IRFIT,0.544,78.75,95.13,tenure 5 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,5
@@ -369,13 +369,13 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 4301-VVZKA,0.558,75.4,95.05,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,16
 5331-RGMTT,0.475,99.05,95.0,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,54
 0315-LVCRK,0.519,84.8,94.95,Contract: Month-to-month; InternetService: Fiber optic; tenure 11 months,Month-to-month,11
-5501-TVMGM,0.684,55.25,94.69,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+5501-TVMGM,0.684,55.25,94.69,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 2460-NGXBJ,0.558,75.2,94.66,Contract: Month-to-month; InternetService: Fiber optic; tenure 11 months,Month-to-month,11
 5989-PGKJB,0.513,86.25,94.55,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,16
 3174-RKMOW,0.447,109.95,94.31,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,35
 2823-LKABH,0.483,95.05,94.13,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,18
 3167-SNQPL,0.467,101.15,94.11,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,38
-0674-EYYZV,0.687,54.65,94.08,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+0674-EYYZV,0.687,54.65,94.08,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 6339-YPSAH,0.561,73.8,93.66,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 7422-WNBTY,0.486,93.35,93.37,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,33
 9714-EDSUC,0.481,94.9,93.29,tenure 4 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,4
@@ -406,7 +406,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 1469-LBJQJ,0.444,105.2,89.41,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,66
 3703-KBKZP,0.542,74.45,89.32,Contract: Month-to-month; InternetService: Fiber optic; senior citizen,Month-to-month,16
 8785-CJSHH,0.456,99.8,88.98,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,60
-0248-IPDFW,0.7,50.1,88.75,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+0248-IPDFW,0.7,50.1,88.75,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 9058-MJLZC,0.469,94.6,88.74,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,24
 3545-CNWRG,0.459,98.35,88.71,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,49
 7048-GXDAY,0.44,106.4,88.59,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,39
@@ -415,7 +415,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 8270-RKSAP,0.556,70.5,88.14,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 7233-DRTRF,0.447,102.4,88.07,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,63
 0177-PXBAT,0.431,109.9,88.07,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,33
-2740-TVLFN,0.696,50.15,88.01,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+2740-TVLFN,0.696,50.15,88.01,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 6458-CYIDZ,0.511,80.7,87.98,tenure 5 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,5
 8120-JDCAM,0.56,69.55,87.96,tenure 4 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,4
 5879-SESNB,0.533,75.25,87.91,Contract: Month-to-month; InternetService: Fiber optic; tenure 11 months,Month-to-month,11
@@ -449,7 +449,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 3234-VKACU,0.537,70.3,83.06,tenure 2 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,2
 9398-MMQTO,0.518,74.45,82.99,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
 5716-LIBJC,0.43,104.15,82.93,InternetService: Fiber optic; tenure 13 months; StreamingMovies: Yes,One year,13
-8445-DNBAE,0.667,50.05,82.65,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+8445-DNBAE,0.667,50.05,82.65,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 5605-IYGFG,0.536,69.85,82.49,tenure 7 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,7
 5916-QEWPT,0.54,69.0,82.46,tenure 2 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,2
 4536-PLEQY,0.477,85.05,82.36,Contract: Month-to-month; InternetService: Fiber optic; tenure 12 months,Month-to-month,12
@@ -470,7 +470,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 8981-FJGLA,0.491,78.0,79.41,Contract: Month-to-month; InternetService: Fiber optic; tenure 11 months,Month-to-month,11
 7813-ZGGAW,0.436,96.6,79.33,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,31
 7586-ZATGZ,0.468,84.9,79.22,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,40
-3518-PZXZQ,0.606,55.3,79.17,tenure 1 months; Contract: Month-to-month; StreamingTV: Yes,Month-to-month,1
+3518-PZXZQ,0.606,55.3,79.17,tenure 1 month; Contract: Month-to-month; StreamingTV: Yes,Month-to-month,1
 5982-FPVQN,0.439,95.15,78.9,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,37
 0641-EVBOJ,0.474,82.3,78.76,tenure 3 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,3
 8404-GFGCZ,0.542,65.6,78.72,tenure 4 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,4
@@ -505,11 +505,11 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 8468-EHYJA,0.416,99.65,74.59,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,57
 0701-RFGFI,0.425,95.4,74.35,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,49
 7483-IQWIB,0.43,92.95,74.32,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,37
-6907-FLBER,0.588,54.3,74.23,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+6907-FLBER,0.588,54.3,74.23,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 9274-UARKJ,0.456,83.2,74.1,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,15
 4879-GZLFH,0.431,92.15,73.81,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,42
 6847-KJLTS,0.412,100.4,73.62,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,58
-7442-YGZFK,0.619,49.8,73.55,tenure 1 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,1
+7442-YGZFK,0.619,49.8,73.55,tenure 1 month; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,1
 9779-DPNEJ,0.463,80.15,73.5,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,22
 8778-LMWTJ,0.481,74.85,73.48,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 1728-CXQBE,0.425,94.25,73.47,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,64
@@ -573,19 +573,19 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 5233-AOZUF,0.461,74.95,68.28,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,29
 5312-UXESG,0.401,98.05,68.06,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,41
 8016-NCFVO,0.37,116.5,67.98,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,55
-8064-RAVOH,0.586,49.85,67.85,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+8064-RAVOH,0.586,49.85,67.85,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 2811-POVEX,0.421,88.45,67.63,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,23
-8356-WUAOJ,0.625,45.0,67.52,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+8356-WUAOJ,0.625,45.0,67.52,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 6486-LHTMA,0.414,90.7,67.27,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingTV: Yes,One year,31
 9281-OFDMF,0.413,90.7,66.96,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,39
 9927-DSWDF,0.385,104.6,66.68,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,22
-9752-ZNQUT,0.589,48.6,66.58,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+9752-ZNQUT,0.589,48.6,66.58,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 7576-JMYWV,0.376,110.2,66.55,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,46
 8123-QBNAZ,0.385,104.5,66.53,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,36
-1928-BXYIV,0.509,61.15,66.12,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+1928-BXYIV,0.509,61.15,66.12,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 3312-ZWLGF,0.44,79.3,66.11,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,29
 6741-EGCBI,0.411,90.5,66.1,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,30
-3841-CONLJ,0.733,35.0,66.1,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+3841-CONLJ,0.733,35.0,66.1,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 8990-ZXLSU,0.474,69.05,66.08,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 1230-QAJDW,0.489,65.25,66.01,tenure 3 months; Contract: Month-to-month; StreamingTV: Yes,Month-to-month,3
 8849-AYPTR,0.409,91.25,65.98,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,33
@@ -596,9 +596,9 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 2027-CWDNU,0.421,85.6,65.55,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,18
 7020-OZKXZ,0.449,75.5,65.45,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 2971-SGAFL,0.439,78.75,65.39,Contract: Month-to-month; tenure 13 months; PaymentMethod: Electronic check,Month-to-month,13
-8705-WZCYL,0.613,44.8,65.28,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+8705-WZCYL,0.613,44.8,65.28,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 5222-IMUKT,0.407,91.05,65.24,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,32
-4373-VVHQL,0.613,44.75,65.21,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+4373-VVHQL,0.613,44.75,65.21,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 2674-MLXMN,0.39,99.65,65.15,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,71
 4619-EVPHY,0.407,91.0,65.07,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,20
 0376-OIWME,0.401,93.6,64.93,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,36
@@ -623,7 +623,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 3692-JHONH,0.373,106.5,62.99,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,52
 1346-UFHAX,0.426,80.0,62.79,Contract: Month-to-month; InternetService: Fiber optic; tenure 13 months,Month-to-month,13
 0224-RLWWD,0.601,44.3,62.65,tenure 2 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,2
-6185-TASNN,0.583,46.3,62.4,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+6185-TASNN,0.583,46.3,62.4,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 2883-ILGWO,0.374,104.9,62.4,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,57
 7351-KYHQH,0.475,64.95,62.35,tenure 7 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,7
 5294-DMSFH,0.405,87.8,62.31,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,29
@@ -634,33 +634,33 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 9659-QEQSY,0.357,115.65,61.93,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,45
 1548-FEHVL,0.37,106.2,61.91,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,61
 1319-YLZJG,0.411,84.6,61.68,Contract: Month-to-month; InternetService: Fiber optic; tenure 12 months,Month-to-month,12
-1406-PUQVY,0.551,49.9,61.57,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+1406-PUQVY,0.551,49.9,61.57,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 9842-EFSYY,0.507,57.2,61.55,tenure 4 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,4
 9432-VOFYX,0.45,70.8,61.48,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,17
 7658-UYUQS,0.405,86.55,61.37,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,21
 9518-XXBXE,0.434,75.3,61.26,Contract: Month-to-month; tenure 10 months; InternetService: Fiber optic,Month-to-month,10
 8631-WUXGY,0.379,99.8,61.23,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,46
 1391-UBDAR,0.441,72.9,61.13,Contract: Month-to-month; InternetService: Fiber optic; tenure 11 months,Month-to-month,11
-1536-HBSWP,0.549,49.9,61.13,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
-2853-CWQFQ,0.493,59.55,61.02,tenure 1 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,1
+1536-HBSWP,0.549,49.9,61.13,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+2853-CWQFQ,0.493,59.55,61.02,tenure 1 month; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,1
 3197-ARFOY,0.37,105.0,61.01,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,19
-4706-DGAHW,0.583,45.2,60.91,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+4706-DGAHW,0.583,45.2,60.91,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 3370-GQEAL,0.406,85.45,60.89,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,30
 2911-WDXMV,0.418,80.55,60.88,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,18
 1769-GRUIK,0.445,71.1,60.64,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,18
 5609-IMCGG,0.408,84.35,60.63,Contract: Month-to-month; InternetService: Fiber optic; tenure 15 months,Month-to-month,15
 7924-GJZFI,0.451,69.3,60.58,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,25
-4727-MCYZG,0.511,55.55,60.47,tenure 1 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,1
-6127-IYJOZ,0.574,45.85,60.42,tenure 1 months; Contract: Month-to-month; senior citizen,Month-to-month,1
+4727-MCYZG,0.511,55.55,60.47,tenure 1 month; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,1
+6127-IYJOZ,0.574,45.85,60.42,tenure 1 month; Contract: Month-to-month; senior citizen,Month-to-month,1
 1399-UBQIU,0.45,69.35,60.3,Contract: Month-to-month; tenure 11 months; PaymentMethod: Electronic check,Month-to-month,11
 3161-GETRM,0.394,90.05,60.25,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,34
 0089-IIQKO,0.375,99.95,59.94,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,39
 2085-BOJKI,0.38,96.65,59.9,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,17
 4828-FAZPK,0.415,79.95,59.54,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,16
 8630-FJLIB,0.445,69.8,59.53,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,18
-3716-UVSPD,0.543,49.3,59.44,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+3716-UVSPD,0.543,49.3,59.44,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 0929-PECLO,0.392,89.6,59.37,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,63
-8720-RQSBJ,0.583,44.0,59.3,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+8720-RQSBJ,0.583,44.0,59.3,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 1685-BQULA,0.384,93.4,59.18,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,40
 3349-ANQNH,0.374,99.5,59.18,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,59
 9450-TRJUU,0.405,83.15,58.89,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,35
@@ -673,7 +673,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 1818-ESQMW,0.389,89.2,57.89,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,27
 2208-UGTGR,0.371,98.6,57.84,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,56
 5981-ZVXOT,0.356,108.35,57.76,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,35
-2103-ZRXFN,0.524,50.75,57.68,tenure 1 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,1
+2103-ZRXFN,0.524,50.75,57.68,tenure 1 month; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,1
 8819-IMISP,0.407,80.45,57.62,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,31
 6729-GDNGC,0.407,80.7,57.58,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,20
 8212-CRQXP,0.408,80.0,57.57,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,22
@@ -703,13 +703,13 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 7967-HYCDE,0.423,70.7,54.67,tenure 8 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,8
 0468-YRPXN,0.362,98.8,54.63,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,29
 2105-PHWON,0.368,95.0,54.54,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,33
-7590-VHVEG,0.715,29.85,54.49,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+7590-VHVEG,0.715,29.85,54.49,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 4007-NHVHI,0.364,96.85,54.33,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,56
 6233-HXJMX,0.377,89.3,54.19,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,45
 0577-WHMEV,0.374,90.7,54.13,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,16
-3961-SXAXY,0.55,44.05,54.13,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+3961-SXAXY,0.55,44.05,54.13,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 8313-KTIHG,0.453,61.3,53.98,tenure 4 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,4
-6650-VJONK,0.55,43.85,53.88,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+6650-VJONK,0.55,43.85,53.88,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 9233-PSYHO,0.358,100.15,53.83,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,45
 5016-IBERQ,0.386,84.25,53.82,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,23
 9552-TGUZV,0.407,75.0,53.74,tenure 8 months; Contract: Month-to-month; InternetService: Fiber optic,Month-to-month,8
@@ -717,30 +717,30 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 0129-KPTWJ,0.366,94.65,53.58,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,72
 7982-VCELR,0.365,94.8,53.43,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,36
 7901-HXJVA,0.402,76.45,53.26,Contract: Month-to-month; InternetService: Fiber optic; tenure 14 months,Month-to-month,14
-1471-GIQKQ,0.503,49.95,52.93,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+1471-GIQKQ,0.503,49.95,52.93,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 9470-XCCEM,0.372,89.65,52.85,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,35
 0749-IRGQE,0.531,45.3,52.59,Contract: Month-to-month; tenure 13 months; PaymentMethod: Electronic check,Month-to-month,13
 9052-VKDUW,0.342,109.4,52.55,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,65
-4065-JJAVA,0.503,49.5,52.45,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+4065-JJAVA,0.503,49.5,52.45,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 4760-THGOT,0.363,94.1,52.37,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,43
-8180-AKMJV,0.535,44.55,52.31,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+8180-AKMJV,0.535,44.55,52.31,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 6599-SFQVE,0.472,55.0,52.22,tenure 6 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,6
 7855-DIWPO,0.419,68.65,52.11,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,21
 7978-DKUQH,0.402,74.6,52.03,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,25
 8645-KWHJO,0.471,55.0,51.98,Contract: Month-to-month; tenure 14 months; PaymentMethod: Electronic check,Month-to-month,14
-2585-KTFRE,0.413,70.45,51.96,tenure 1 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,1
+2585-KTFRE,0.413,70.45,51.96,tenure 1 month; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,1
 2040-VZIKE,0.351,100.85,51.92,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,49
 5035-BVCXS,0.398,75.9,51.8,Contract: Month-to-month; InternetService: Fiber optic; tenure 11 months,Month-to-month,11
 1258-YMZNM,0.338,110.5,51.78,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,27
-2275-RBYQS,0.525,45.4,51.74,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+2275-RBYQS,0.525,45.4,51.74,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 7426-GSWPO,0.347,103.5,51.55,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,64
 9667-TKTVZ,0.471,54.35,51.49,tenure 2 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,2
 8782-LKFPK,0.367,90.4,51.48,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,44
 5886-VLQVU,0.367,89.85,51.47,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,35
 1421-HCERK,0.344,105.7,51.45,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,30
 0422-UXFAP,0.353,98.85,51.45,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,51
-5133-POWUA,0.519,45.8,51.3,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
-1478-VPOAD,0.533,43.8,51.25,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+5133-POWUA,0.519,45.8,51.3,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+1478-VPOAD,0.533,43.8,51.25,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 4811-JBUVU,0.367,89.9,51.23,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,30
 5533-NHFRF,0.529,44.4,51.2,tenure 7 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,7
 5173-WXOQV,0.43,64.2,51.16,tenure 2 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,2
@@ -749,27 +749,27 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 2519-LBNQL,0.344,104.35,51.05,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,60
 3050-GBUSH,0.616,34.8,51.03,tenure 3 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,3
 2921-XWDJH,0.378,83.45,51.02,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,38
-3566-HJGPK,0.519,45.55,51.02,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+3566-HJGPK,0.519,45.55,51.02,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 0531-ZZJWQ,0.4,74.0,50.98,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,55
 6862-CQUMB,0.355,96.1,50.89,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,37
 6908-VVYHM,0.364,90.65,50.87,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,65
 4329-YPDDQ,0.339,108.2,50.72,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,20
 7718-RXDGG,0.414,68.6,50.69,Contract: Month-to-month; InternetService: Fiber optic; tenure 15 months,Month-to-month,15
-1845-ZLLIG,0.489,50.15,50.63,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+1845-ZLLIG,0.489,50.15,50.63,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 9776-OJUZI,0.356,95.45,50.63,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,65
-1942-OQFRW,0.528,44.0,50.62,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+1942-OQFRW,0.528,44.0,50.62,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 7567-ECMCM,0.384,79.85,50.62,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,24
 0829-XXPLX,0.365,89.4,50.58,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,20
-3413-BMNZE,0.518,45.25,50.47,tenure 1 months; Contract: Month-to-month; senior citizen,Month-to-month,1
+3413-BMNZE,0.518,45.25,50.47,tenure 1 month; Contract: Month-to-month; senior citizen,Month-to-month,1
 6416-YJTTB,0.385,79.5,50.47,Contract: Month-to-month; InternetService: Fiber optic; tenure 11 months,Month-to-month,11
 2988-GBIVW,0.363,90.85,50.42,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,70
-8950-MTZNV,0.519,44.95,50.35,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
-8710-YGLWG,0.519,44.9,50.29,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+8950-MTZNV,0.519,44.95,50.35,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+8710-YGLWG,0.519,44.9,50.29,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 6078-VESFR,0.406,70.45,50.23,Contract: Month-to-month; InternetService: Fiber optic; tenure 13 months,Month-to-month,13
-9214-EKVXR,0.525,44.0,50.14,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+9214-EKVXR,0.525,44.0,50.14,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 4462-CYWMH,0.363,89.8,49.99,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,62
 7562-UXTPG,0.406,70.15,49.88,Contract: Month-to-month; InternetService: Fiber optic; tenure 13 months,Month-to-month,13
-0082-LDZUE,0.519,44.3,49.62,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+0082-LDZUE,0.519,44.3,49.62,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 3987-KQDDU,0.39,75.6,49.51,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
 1078-TDCRN,0.655,30.75,49.45,tenure 3 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,3
 0380-NEAVX,0.346,99.85,49.37,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,34
@@ -794,7 +794,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 6635-CPNUN,0.344,96.6,47.28,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,28
 9777-WJJPR,0.356,88.65,47.13,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,31
 0928-JMXNP,0.646,29.9,47.12,tenure 4 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,4
-2903-YYTBW,0.502,44.55,47.12,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+2903-YYTBW,0.502,44.55,47.12,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 6217-TOWGS,0.382,75.4,47.06,Contract: Month-to-month; StreamingMovies: Yes; StreamingTV: Yes,Month-to-month,17
 4526-ZJJTM,0.356,88.4,46.91,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,25
 4581-LNWUM,0.473,49.15,46.9,Contract: Month-to-month; tenure 13 months; PaymentMethod: Electronic check,Month-to-month,13
@@ -802,7 +802,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 7410-OIEDU,0.371,79.85,46.74,Contract: Month-to-month; tenure 10 months; InternetService: Fiber optic,Month-to-month,10
 0924-BJCRC,0.353,89.45,46.66,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,60
 0319-QZTCO,0.428,58.7,46.51,tenure 3 months; Contract: Month-to-month; StreamingTV: Yes,Month-to-month,3
-0623-GDISB,0.475,48.45,46.51,tenure 1 months; Contract: Month-to-month; TechSupport: No,Month-to-month,1
+0623-GDISB,0.475,48.45,46.51,tenure 1 month; Contract: Month-to-month; TechSupport: No,Month-to-month,1
 8677-HDZEE,0.331,105.45,46.49,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,56
 8065-BVEPF,0.339,99.1,46.49,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,65
 5671-UUNXD,0.337,100.65,46.48,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,50
@@ -813,11 +813,11 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 5712-AHQNN,0.348,91.65,46.06,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,43
 1855-AGAWH,0.345,93.8,45.99,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,31
 3481-JHUZH,0.367,80.25,45.97,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,41
-7365-BVCJH,0.73,24.4,45.81,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+7365-BVCJH,0.73,24.4,45.81,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 7339-POGZN,0.459,50.7,45.8,tenure 4 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,4
 9643-YBLUR,0.391,69.05,45.49,Contract: Month-to-month; tenure 9 months; StreamingMovies: Yes,Month-to-month,9
 9169-BSVIN,0.377,74.75,45.41,Contract: Month-to-month; tenure 12 months; StreamingMovies: Yes,Month-to-month,12
-5522-JBWMO,0.495,44.0,45.38,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+5522-JBWMO,0.495,44.0,45.38,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 2144-BFDSO,0.324,108.75,45.37,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,50
 1436-ZMJAN,0.394,67.8,45.28,Contract: Month-to-month; tenure 10 months; StreamingMovies: Yes,Month-to-month,10
 6745-JEFZB,0.346,91.5,45.27,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,35
@@ -828,24 +828,24 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 0064-YIJGF,0.373,75.75,44.86,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,27
 6402-EJMWF,0.432,55.3,44.59,tenure 4 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,4
 2476-YGEFM,0.371,76.0,44.52,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,29
-0374-AACSZ,0.453,50.15,44.22,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+0374-AACSZ,0.453,50.15,44.22,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 9921-EZKBY,0.337,95.3,44.18,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,33
 7077-XJMET,0.374,74.15,44.09,Contract: Month-to-month; tenure 12 months; PaymentMethod: Electronic check,Month-to-month,12
 7975-TZMLR,0.327,103.1,44.03,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,47
 0118-JPNOY,0.351,85.8,43.99,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,26
-2862-PFNIK,0.703,24.7,43.98,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+2862-PFNIK,0.703,24.7,43.98,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 8495-LJDFO,0.32,108.95,43.71,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,64
 7129-ACFOG,0.433,53.8,43.59,tenure 5 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,5
 2604-IJPDU,0.333,96.55,43.49,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,20
 9626-VFRGG,0.345,88.5,43.46,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,41
 2122-YWVYA,0.368,75.4,43.33,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,18
 1930-WNXSB,0.338,92.85,43.25,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,58
-8757-TFHHJ,0.449,49.8,43.15,tenure 1 months; Contract: Month-to-month; TechSupport: No,Month-to-month,1
+8757-TFHHJ,0.449,49.8,43.15,tenure 1 month; Contract: Month-to-month; TechSupport: No,Month-to-month,1
 3898-GUYTS,0.332,97.05,43.07,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,45
 5816-QVHRX,0.328,100.3,43.05,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,37
 7277-OZCGZ,0.342,89.05,42.96,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,22
 4238-HFHSN,0.354,82.15,42.95,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,61
-7312-XSBAT,0.448,49.75,42.9,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+7312-XSBAT,0.448,49.75,42.9,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 3969-GYXEL,0.364,76.4,42.9,Contract: Month-to-month; InternetService: Fiber optic; tenure 11 months,Month-to-month,11
 9522-BNTHX,0.42,56.25,42.86,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,34
 2074-GUHPQ,0.337,92.7,42.78,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,17
@@ -857,12 +857,12 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 7272-QDCKA,0.326,100.2,42.42,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,28
 8654-DHAOW,0.426,54.15,42.41,tenure 2 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,2
 6692-YQHXC,0.376,69.95,42.32,Contract: Month-to-month; InternetService: Fiber optic; OnlineSecurity: No,Month-to-month,16
-7794-JASDG,0.439,50.75,42.23,tenure 1 months; Contract: Month-to-month; TechSupport: No,Month-to-month,1
+7794-JASDG,0.439,50.75,42.23,tenure 1 month; Contract: Month-to-month; TechSupport: No,Month-to-month,1
 5895-QSXOD,0.376,70.05,42.22,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
-6888-SBYAI,0.439,50.7,42.19,tenure 1 months; Contract: Month-to-month; TechSupport: No,Month-to-month,1
+6888-SBYAI,0.439,50.7,42.19,tenure 1 month; Contract: Month-to-month; TechSupport: No,Month-to-month,1
 9732-EQMWY,0.326,99.4,42.08,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,49
 0100-DUVFC,0.32,104.8,42.07,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,70
-8985-OOPOS,0.366,74.1,42.0,tenure 1 months; StreamingMovies: Yes; StreamingTV: Yes,One year,1
+8985-OOPOS,0.366,74.1,42.0,tenure 1 month; StreamingMovies: Yes; StreamingTV: Yes,One year,1
 5804-HYIEZ,0.318,106.05,41.97,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,70
 7895-VONWT,0.449,48.25,41.73,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,25
 0730-KOAVE,0.331,94.3,41.64,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,30
@@ -870,11 +870,11 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 6362-QHAFM,0.315,108.3,41.55,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,42
 2386-OWURY,0.329,95.3,41.41,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,58
 0410-IPFTY,0.345,83.85,41.4,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,31
-8286-AFUYI,0.448,47.95,41.35,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
-6145-NNPNO,0.468,44.15,41.3,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+8286-AFUYI,0.448,47.95,41.35,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+6145-NNPNO,0.468,44.15,41.3,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 4537-DKTAL,0.46,45.55,41.28,tenure 2 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,2
-9108-EJFJP,0.422,53.55,41.16,tenure 1 months; Contract: Month-to-month; TechSupport: No,Month-to-month,1
-4195-NZGTA,0.661,25.25,41.13,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+9108-EJFJP,0.422,53.55,41.16,tenure 1 month; Contract: Month-to-month; TechSupport: No,Month-to-month,1
+4195-NZGTA,0.661,25.25,41.13,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 0599-XNYDO,0.372,69.8,41.08,Contract: Month-to-month; InternetService: Fiber optic; OnlineSecurity: No,Month-to-month,20
 0212-ISBBF,0.435,50.35,41.08,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,22
 2172-EJXVF,0.316,105.9,41.06,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,71
@@ -884,13 +884,13 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 2523-EWWZL,0.356,76.1,40.34,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,27
 2325-WINES,0.316,104.05,40.3,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,32
 1728-BQDMA,0.46,44.45,40.28,tenure 2 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,2
-7537-RBWEA,0.653,25.15,40.27,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+7537-RBWEA,0.653,25.15,40.27,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
 3569-EDBPQ,0.341,84.35,40.21,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,24
 6646-JPPHA,0.35,78.85,40.2,Contract: Month-to-month; InternetService: Fiber optic; tenure 14 months,Month-to-month,14
 5365-LLFYV,0.452,45.85,40.16,tenure 2 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,2
 9631-XEYKE,0.429,50.4,40.1,tenure 3 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,3
 9544-PYPSJ,0.324,96.1,40.06,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,62
-4367-NHWMM,0.653,24.9,39.87,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+4367-NHWMM,0.653,24.9,39.87,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
 1307-TVUFB,0.348,79.35,39.86,Contract: Month-to-month; InternetService: Fiber optic; senior citizen,Month-to-month,42
 2831-EBWRN,0.449,45.9,39.82,tenure 4 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,4
 0867-LDTTC,0.355,75.15,39.76,tenure 5 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,5
@@ -903,7 +903,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 3094-JOJAI,0.353,74.15,38.63,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,18
 0734-OXWBT,0.36,70.7,38.5,tenure 3 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,3
 5336-UFNZP,0.307,107.45,38.32,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,65
-2049-BAFNW,0.505,35.9,38.29,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+2049-BAFNW,0.505,35.9,38.29,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
 9272-LSVYH,0.36,70.15,38.22,Contract: Month-to-month; tenure 10 months; InternetService: Fiber optic,Month-to-month,10
 7271-AJDTL,0.321,94.45,38.19,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,55
 2806-MLNTI,0.309,105.1,38.17,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,52
@@ -911,23 +911,23 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 1552-AAGRX,0.308,106.4,38.13,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,30
 4821-SJHJV,0.326,89.6,38.11,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,32
 9708-HPXWZ,0.441,45.4,38.03,tenure 5 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,5
-1895-QTKDO,0.448,43.95,37.86,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+1895-QTKDO,0.448,43.95,37.86,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 5172-MIGPM,0.368,65.55,37.66,tenure 4 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,4
 9572-WUKSB,0.558,29.9,37.65,tenure 3 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,3
 9992-UJOEL,0.416,50.3,37.62,tenure 2 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,2
 9505-SQFSW,0.467,40.3,37.58,tenure 3 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,3
-7754-IXRMC,0.438,45.35,37.51,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
-6582-OIVSP,0.438,45.3,37.47,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
-7252-NTGSS,0.438,45.15,37.34,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+7754-IXRMC,0.438,45.35,37.51,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+6582-OIVSP,0.438,45.3,37.47,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+7252-NTGSS,0.438,45.15,37.34,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 6891-JPYFF,0.307,105.25,37.3,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,48
 4660-IRIBM,0.326,87.9,37.28,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,18
 4010-YLMVT,0.305,106.6,37.27,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,56
 1216-BGTSP,0.303,108.45,37.14,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,45
 2277-VWCNI,0.42,48.75,37.1,tenure 4 months; Contract: Month-to-month; senior citizen,Month-to-month,4
 5035-PGZXH,0.305,106.8,37.08,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,56
-2672-OJQZP,0.438,44.75,37.01,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+2672-OJQZP,0.438,44.75,37.01,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 9812-GHVRI,0.33,83.85,36.85,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,40
-9244-ZVAPM,0.433,45.6,36.84,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+9244-ZVAPM,0.433,45.6,36.84,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 6353-BRMMA,0.307,104.1,36.82,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,54
 2858-EIMXH,0.315,95.85,36.82,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,53
 0708-LGSMF,0.363,65.85,36.74,Contract: Month-to-month; tenure 13 months; PaymentMethod: Electronic check,Month-to-month,13
@@ -939,15 +939,15 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 2101-RANCD,0.346,73.1,36.27,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,55
 7789-HKSBS,0.304,105.2,36.19,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,42
 5141-ZUVBH,0.316,93.0,36.18,Contract: Month-to-month; tenure 9 months; InternetService: Fiber optic,Month-to-month,9
-5207-PLSTK,0.414,48.75,36.13,tenure 1 months; Contract: Month-to-month; TechSupport: No,Month-to-month,1
+5207-PLSTK,0.414,48.75,36.13,tenure 1 month; Contract: Month-to-month; TechSupport: No,Month-to-month,1
 9822-WMWVG,0.302,106.5,36.08,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,41
-4146-SVFUD,0.433,44.6,36.03,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+4146-SVFUD,0.433,44.6,36.03,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 1656-DRSMG,0.299,109.85,36.02,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,63
 0096-BXERS,0.407,50.35,35.94,tenure 6 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,6
-5858-EAFCZ,0.433,44.45,35.91,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+5858-EAFCZ,0.433,44.45,35.91,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 9681-KYGYB,0.321,88.2,35.89,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,49
 4931-TRZWN,0.347,71.95,35.85,Contract: Month-to-month; tenure 13 months; PaymentMethod: Electronic check,Month-to-month,13
-2209-XADXF,0.6,25.25,35.61,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+2209-XADXF,0.6,25.25,35.61,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
 8564-LDKFL,0.302,106.0,35.58,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,40
 6128-AQBMT,0.39,53.95,35.27,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,41
 1910-FMXJM,0.33,80.4,35.19,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,36
@@ -990,8 +990,8 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 1215-FIGMP,0.31,89.9,32.77,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,60
 7905-TVXTA,0.35,64.35,32.76,tenure 5 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,5
 1228-ZLNBX,0.329,75.3,32.75,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,21
-6158-HDPXZ,0.565,25.35,32.57,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
-8885-QSQBX,0.39,49.55,32.35,tenure 1 months; Contract: Month-to-month; TechSupport: No,Month-to-month,1
+6158-HDPXZ,0.565,25.35,32.57,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+8885-QSQBX,0.39,49.55,32.35,tenure 1 month; Contract: Month-to-month; TechSupport: No,Month-to-month,1
 4993-JCRGJ,0.315,84.3,32.32,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,26
 7251-LJBQN,0.295,103.75,32.3,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,40
 2378-HTWFW,0.307,91.0,32.21,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,35
@@ -999,18 +999,18 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 6844-DZKRF,0.386,50.2,32.1,tenure 2 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,2
 7853-OETYL,0.515,29.05,32.06,tenure 4 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,4
 1100-DDVRV,0.387,49.8,32.06,Contract: Month-to-month; MultipleLines: No phone service; StreamingMovies: Yes,Month-to-month,17
-6656-JWRQX,0.499,30.55,32.0,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
-2043-WVTQJ,0.368,55.7,31.98,tenure 1 months; Contract: Month-to-month; TechSupport: No,Month-to-month,1
+6656-JWRQX,0.499,30.55,32.0,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+2043-WVTQJ,0.368,55.7,31.98,tenure 1 month; Contract: Month-to-month; TechSupport: No,Month-to-month,1
 6637-KYRCV,0.498,30.5,31.84,tenure 5 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,5
-3577-AMVUX,0.369,55.05,31.84,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
-9895-VFOXH,0.571,24.4,31.82,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+3577-AMVUX,0.369,55.05,31.84,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+9895-VFOXH,0.571,24.4,31.82,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
 3413-DHLPB,0.293,103.75,31.78,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,60
 6067-NGCEU,0.288,111.05,31.74,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,65
 7821-DPRQE,0.29,107.7,31.64,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,68
 4680-KUTAJ,0.366,55.6,31.61,Contract: Month-to-month; tenure 11 months; PaymentMethod: Electronic check,Month-to-month,11
 9026-LHEVG,0.423,40.75,31.56,Contract: Month-to-month; tenure 9 months; PaymentMethod: Electronic check,Month-to-month,9
 4098-NAUKP,0.312,84.65,31.5,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,68
-3439-GVUSX,0.565,24.4,31.35,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+3439-GVUSX,0.565,24.4,31.35,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
 0295-QVKPB,0.344,63.95,31.34,tenure 5 months; Contract: Month-to-month; StreamingTV: Yes,Month-to-month,5
 4488-KQFDT,0.292,103.95,31.31,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,61
 7346-MEDWM,0.313,83.25,31.26,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,59
@@ -1027,9 +1027,9 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 7964-VEXDG,0.314,80.35,30.47,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,21
 3446-QDSZF,0.361,55.5,30.44,tenure 4 months; Contract: Month-to-month; StreamingTV: Yes,Month-to-month,4
 6218-KNUBD,0.35,59.45,30.42,tenure 6 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,6
-5999-LCXAO,0.491,29.9,30.4,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+5999-LCXAO,0.491,29.9,30.4,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
 1849-RJYIG,0.348,60.0,30.21,tenure 8 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,8
-1816-FLZDK,0.494,29.15,29.96,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+1816-FLZDK,0.494,29.15,29.96,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
 9332-GYWLO,0.36,54.85,29.94,tenure 6 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,6
 1465-LNTLJ,0.337,64.4,29.94,tenure 8 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,8
 4937-QPZPO,0.292,99.9,29.93,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,61
@@ -1046,20 +1046,20 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 9761-XUJWD,0.333,65.6,29.52,tenure 5 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,5
 3090-LETTY,0.342,60.95,29.42,tenure 2 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,2
 6807-SIWJI,0.286,104.85,29.4,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,38
-2538-OIMXF,0.538,24.7,29.3,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+2538-OIMXF,0.538,24.7,29.3,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
 8149-AIQCG,0.319,73.15,29.17,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,39
 8544-GOQSH,0.31,80.05,29.15,Contract: Month-to-month; InternetService: Fiber optic; tenure 14 months,Month-to-month,14
-2607-FBDFF,0.373,49.0,29.06,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+2607-FBDFF,0.373,49.0,29.06,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 9819-FBNSV,0.32,72.25,29.04,Contract: Month-to-month; InternetService: Fiber optic; senior citizen,Month-to-month,37
 4957-TREIR,0.334,64.4,29.03,tenure 3 months; Contract: Month-to-month; StreamingTV: Yes,Month-to-month,3
 9909-IDLEK,0.291,96.8,28.86,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,20
 0274-JKUJR,0.342,58.85,28.4,tenure 7 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,7
 3583-KRKMD,0.312,75.9,28.38,Contract: Month-to-month; InternetService: Fiber optic; OnlineSecurity: No,Month-to-month,18
 6985-HAYWX,0.308,79.3,28.36,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,26
-7246-ZGQDF,0.353,54.5,28.33,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+7246-ZGQDF,0.353,54.5,28.33,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 5568-DMXZS,0.328,65.45,28.28,tenure 8 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,8
 5630-AHZIL,0.33,64.5,28.25,tenure 3 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,3
-5351-QESIO,0.532,24.2,28.24,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+5351-QESIO,0.532,24.2,28.24,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
 5924-IFQTT,0.316,72.8,28.18,Contract: Month-to-month; tenure 13 months; PaymentMethod: Electronic check,Month-to-month,13
 8167-GJLRN,0.464,30.4,27.98,tenure 3 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,3
 8647-SDTWQ,0.313,74.3,27.97,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,57
@@ -1071,16 +1071,16 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 0106-GHRQR,0.316,71.4,27.66,Contract: Month-to-month; StreamingMovies: Yes; MultipleLines: Yes,Month-to-month,16
 4226-KKDON,0.324,66.65,27.65,tenure 8 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,8
 3733-LSYCE,0.31,75.35,27.65,Contract: Month-to-month; InternetService: Fiber optic; tenure 15 months,Month-to-month,15
-2712-SYWAY,0.506,25.7,27.58,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+2712-SYWAY,0.506,25.7,27.58,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 2178-PMGCJ,0.318,69.7,27.54,Contract: Month-to-month; InternetService: Fiber optic; OnlineSecurity: No,Month-to-month,22
 8033-VCZGH,0.282,103.95,27.53,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,50
-2273-QCKXA,0.364,49.05,27.5,tenure 1 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
+2273-QCKXA,0.364,49.05,27.5,tenure 1 month; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,1
 1853-ARAAQ,0.359,50.35,27.39,Contract: Month-to-month; MultipleLines: No phone service; StreamingMovies: Yes,Month-to-month,26
-8695-WDYEA,0.356,51.25,27.28,tenure 1 months; Contract: Month-to-month; TechSupport: No,Month-to-month,1
+8695-WDYEA,0.356,51.25,27.28,tenure 1 month; Contract: Month-to-month; TechSupport: No,Month-to-month,1
 0365-GXEZS,0.304,78.2,27.01,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,18
 6917-YACBP,0.292,89.75,26.95,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,59
 0058-EVZWM,0.292,89.8,26.93,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,55
-6917-IAYHD,0.43,33.6,26.87,tenure 1 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
+6917-IAYHD,0.43,33.6,26.87,tenure 1 month; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,1
 4459-BBGHE,0.375,44.5,26.76,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,30
 5934-TSSAU,0.307,75.3,26.69,Contract: Month-to-month; InternetService: Fiber optic; OnlineSecurity: No,Month-to-month,23
 9774-NRNAU,0.296,84.8,26.65,Contract: Month-to-month; StreamingMovies: Yes; StreamingTV: Yes,Month-to-month,27
@@ -1146,7 +1146,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 6921-OZMFH,0.323,55.7,22.93,tenure 5 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,5
 4468-KAZHE,0.314,60.0,22.91,Contract: Month-to-month; PaymentMethod: Electronic check; StreamingMovies: Yes,Month-to-month,20
 7929-DMBCV,0.287,81.0,22.84,Contract: Month-to-month; InternetService: Fiber optic; OnlineSecurity: No,Month-to-month,20
-9537-VHDTA,0.331,51.2,22.66,tenure 1 months; Contract: Month-to-month; TechSupport: No,Month-to-month,1
+9537-VHDTA,0.331,51.2,22.66,tenure 1 month; Contract: Month-to-month; TechSupport: No,Month-to-month,1
 0430-IHCDJ,0.336,49.0,22.6,Contract: Month-to-month; PaymentMethod: Electronic check; tenure 15 months,Month-to-month,15
 1784-EZDKJ,0.267,106.8,22.4,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,51
 6300-BWMJX,0.275,93.35,22.39,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,59
@@ -1158,7 +1158,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 7426-WEIJX,0.284,80.95,22.19,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,60
 9281-PKKZE,0.348,43.95,22.11,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,46
 6234-PFPXL,0.272,95.9,22.09,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,22
-1453-RZFON,0.331,49.9,22.08,tenure 1 months; Contract: Month-to-month; TechSupport: No,Month-to-month,1
+1453-RZFON,0.331,49.9,22.08,tenure 1 month; Contract: Month-to-month; TechSupport: No,Month-to-month,1
 1169-WCVAK,0.277,88.8,22.06,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,19
 4824-GUCBY,0.283,81.7,22.0,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,22
 1763-WQFUK,0.329,50.5,21.99,tenure 3 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,3
@@ -1220,7 +1220,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 3620-MWJNE,0.305,54.45,18.93,tenure 2 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,2
 2279-AXJJK,0.263,95.65,18.91,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,52
 1956-YIFGE,0.261,100.05,18.9,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,22
-2692-PFYTJ,0.412,25.75,18.85,tenure 1 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,1
+2692-PFYTJ,0.412,25.75,18.85,tenure 1 month; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,1
 6339-DKLMK,0.373,31.65,18.81,Contract: Month-to-month; tenure 13 months; PaymentMethod: Electronic check,Month-to-month,13
 4080-IIARD,0.277,76.2,18.75,Contract: Month-to-month; tenure 13 months; PaymentMethod: Electronic check,Month-to-month,13
 9943-VSZUV,0.277,75.7,18.73,Contract: Month-to-month; InternetService: Fiber optic; senior citizen,Month-to-month,67
@@ -1239,8 +1239,8 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 2045-BMBTJ,0.292,59.45,17.98,Contract: Month-to-month; MultipleLines: No phone service; StreamingMovies: Yes,Month-to-month,33
 7850-VWJUU,0.275,75.0,17.89,Contract: Month-to-month; InternetService: Fiber optic; TechSupport: No,Month-to-month,23
 6854-EXGSF,0.284,65.5,17.85,tenure 8 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,8
-3069-SSVSN,0.4,25.85,17.84,tenure 1 months; MultipleLines: No phone service; OnlineSecurity: No,One year,1
-8896-BQTTI,0.406,25.0,17.83,tenure 1 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,1
+3069-SSVSN,0.4,25.85,17.84,tenure 1 month; MultipleLines: No phone service; OnlineSecurity: No,One year,1
+8896-BQTTI,0.406,25.0,17.83,tenure 1 month; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,1
 9445-ZUEQE,0.266,85.2,17.82,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,27
 6627-CFOSN,0.258,99.45,17.78,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,59
 2257-BOVXD,0.282,66.6,17.76,Contract: Month-to-month; tenure 14 months; StreamingTV: Yes,Month-to-month,14
@@ -1352,7 +1352,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 3345-PBBFH,0.272,49.55,11.37,tenure 8 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,8
 5334-JLAXU,0.242,94.1,11.31,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,60
 6538-POCHL,0.248,79.0,11.3,Contract: Month-to-month; InternetService: Fiber optic; OnlineSecurity: No,Month-to-month,33
-7814-LEEVE,0.36,20.3,11.12,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+7814-LEEVE,0.36,20.3,11.12,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 1356-MKYSK,0.248,78.65,11.12,tenure 6 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,6
 7351-MHQVU,0.268,50.95,11.03,tenure 6 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,6
 2000-MPKCA,0.237,107.75,11.0,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,58
@@ -1369,11 +1369,11 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 5149-TGWDZ,0.237,104.55,10.63,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,21
 6624-JDRDS,0.305,29.45,10.26,tenure 6 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,6
 9825-YCXWZ,0.236,101.1,10.13,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,41
-1098-TDVUQ,0.354,19.25,10.08,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+1098-TDVUQ,0.354,19.25,10.08,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 4468-YDOVK,0.266,48.65,10.06,tenure 5 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,5
 9767-FFLEM,0.249,69.5,10.05,Contract: Month-to-month; InternetService: Fiber optic; OnlineSecurity: No,Month-to-month,38
 5309-TAIKL,0.253,62.8,10.03,tenure 7 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,7
-7291-CDTMJ,0.349,19.65,9.94,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+7291-CDTMJ,0.349,19.65,9.94,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 0804-XBFBV,0.318,25.2,9.93,Contract: Month-to-month; tenure 11 months; PaymentMethod: Electronic check,Month-to-month,11
 1919-RTPQD,0.27,44.75,9.89,tenure 7 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,7
 4753-PADAS,0.234,105.7,9.85,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,67
@@ -1384,17 +1384,17 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 8910-LEDAG,0.245,71.55,9.44,Contract: Month-to-month; InternetService: Fiber optic; senior citizen,Month-to-month,34
 3845-FXCYS,0.341,19.65,9.42,tenure 2 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,2
 4130-MZLCC,0.26,50.55,9.39,tenure 5 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,5
-8620-RJPZN,0.334,20.7,9.37,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+8620-RJPZN,0.334,20.7,9.37,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 7876-BEUTG,0.261,48.8,9.28,Contract: Month-to-month; tenure 15 months; MultipleLines: Yes,Month-to-month,15
-2480-JZOSN,0.333,20.65,9.27,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+2480-JZOSN,0.333,20.65,9.27,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 7147-AYBAA,0.245,70.35,9.24,Contract: Month-to-month; InternetService: Fiber optic; OnlineSecurity: No,Month-to-month,37
 5311-IHLEI,0.259,50.95,9.23,Contract: Month-to-month; tenure 12 months; MultipleLines: No phone service,Month-to-month,12
 1442-BQPVU,0.296,29.15,9.21,Contract: Month-to-month; tenure 13 months; PaymentMethod: Electronic check,Month-to-month,13
 7669-LCRSD,0.254,56.3,9.16,Contract: Month-to-month; tenure 12 months; StreamingTV: Yes,Month-to-month,12
 8679-LZBMD,0.236,90.65,9.16,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,44
 7966-YOTQW,0.255,54.5,9.13,Contract: Month-to-month; tenure 10 months; MultipleLines: Yes,Month-to-month,10
-5088-QZLRL,0.329,20.65,8.99,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
-1156-ZFYDO,0.334,19.75,8.94,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+5088-QZLRL,0.329,20.65,8.99,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+1156-ZFYDO,0.334,19.75,8.94,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 3301-LSLWQ,0.246,66.1,8.94,Contract: Month-to-month; PaymentMethod: Electronic check; StreamingMovies: Yes,Month-to-month,29
 7128-GGCNO,0.242,72.8,8.88,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,46
 7319-VENRZ,0.246,64.3,8.82,tenure 7 months; Contract: Month-to-month; StreamingTV: Yes,Month-to-month,7
@@ -1405,38 +1405,38 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 4280-DLSHD,0.253,54.75,8.74,tenure 8 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,8
 7766-CLTIC,0.248,60.95,8.72,Contract: Month-to-month; tenure 10 months; StreamingMovies: Yes,Month-to-month,10
 0282-NVSJS,0.291,29.3,8.69,Contract: Month-to-month; tenure 12 months; MultipleLines: No phone service,Month-to-month,12
-7853-WNZSY,0.33,19.75,8.67,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+7853-WNZSY,0.33,19.75,8.67,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 7396-VJUZB,0.262,45.25,8.67,tenure 4 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,4
-4634-JLRJT,0.327,20.35,8.66,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
-0670-KDOMA,0.327,20.25,8.62,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+4634-JLRJT,0.327,20.35,8.66,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+0670-KDOMA,0.327,20.25,8.62,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 3787-TRIAL,0.3,26.05,8.6,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,21
-2080-SRCDE,0.302,25.4,8.56,tenure 1 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,1
+2080-SRCDE,0.302,25.4,8.56,tenure 1 month; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,1
 3606-SBKRY,0.256,50.05,8.54,PaymentMethod: Electronic check; MultipleLines: No phone service; StreamingMovies: Yes,One year,31
-8992-CEUEN,0.334,18.85,8.53,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
-4781-ZXYGU,0.326,20.15,8.52,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+8992-CEUEN,0.334,18.85,8.53,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+4781-ZXYGU,0.326,20.15,8.52,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 6253-WRFHY,0.245,64.75,8.48,tenure 13 months; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,13
-7617-EYGLW,0.329,19.45,8.47,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+7617-EYGLW,0.329,19.45,8.47,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 4439-YRNVD,0.273,36.25,8.47,Contract: Month-to-month; tenure 10 months; PaymentMethod: Electronic check,Month-to-month,10
 5370-IIVVL,0.231,104.5,8.38,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,37
 3999-WRNGR,0.255,49.75,8.37,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,60
-4232-JGKIY,0.329,19.2,8.36,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
-5996-DAOQL,0.322,20.45,8.35,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
-8262-COGGB,0.322,20.45,8.35,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+4232-JGKIY,0.329,19.2,8.36,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+5996-DAOQL,0.322,20.45,8.35,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+8262-COGGB,0.322,20.45,8.35,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 1848-LBZHY,0.254,50.3,8.34,tenure 7 months; Contract: Month-to-month; TechSupport: No,Month-to-month,7
-1622-HSHSF,0.327,19.55,8.32,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+1622-HSHSF,0.327,19.55,8.32,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 3873-NFTGI,0.25,55.5,8.3,Contract: Month-to-month; tenure 14 months; MultipleLines: Yes,Month-to-month,14
-8566-YPRGL,0.327,19.5,8.3,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
-2081-KJSQF,0.322,20.25,8.27,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
-7298-IZWLY,0.327,19.4,8.26,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
-4661-NJEUX,0.322,20.05,8.19,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
-2369-FEVNO,0.322,19.9,8.13,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+8566-YPRGL,0.327,19.5,8.3,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+2081-KJSQF,0.322,20.25,8.27,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+7298-IZWLY,0.327,19.4,8.26,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+4661-NJEUX,0.322,20.05,8.19,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+2369-FEVNO,0.322,19.9,8.13,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 5131-PONJI,0.233,90.4,8.12,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,49
 5600-PDUJF,0.254,49.5,8.11,tenure 6 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,6
-5701-SVCWR,0.302,24.0,8.09,tenure 1 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,1
-2465-BLLEU,0.322,19.75,8.07,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+5701-SVCWR,0.302,24.0,8.09,tenure 1 month; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,1
+2465-BLLEU,0.322,19.75,8.07,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 8294-UIMBA,0.232,94.4,8.05,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,30
 3541-ZNUHK,0.234,85.1,8.0,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,55
-5906-BFOZT,0.322,19.5,7.96,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+5906-BFOZT,0.322,19.5,7.96,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 1049-FYSYG,0.27,35.65,7.95,Contract: Month-to-month; MultipleLines: No phone service; OnlineSecurity: No,Month-to-month,17
 3528-HFRIQ,0.25,52.3,7.83,Contract: Month-to-month; MultipleLines: No phone service; StreamingMovies: Yes,Month-to-month,71
 4307-KWMXE,0.269,35.75,7.8,Contract: Month-to-month; tenure 10 months; PaymentMethod: Electronic check,Month-to-month,10
@@ -1451,18 +1451,18 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 5949-HGVJL,0.237,73.05,7.55,Contract: Month-to-month; PaymentMethod: Electronic check; StreamingMovies: Yes,Month-to-month,26
 6288-LBEAR,0.235,79.1,7.53,Contract: Month-to-month; InternetService: Fiber optic; OnlineSecurity: No,Month-to-month,23
 3842-QTGDL,0.234,80.75,7.47,Contract: Month-to-month; InternetService: Fiber optic; TechSupport: No,Month-to-month,16
-3807-XHCJH,0.311,20.0,7.43,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+3807-XHCJH,0.311,20.0,7.43,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 8069-YQQAJ,0.275,31.1,7.41,Contract: Month-to-month; tenure 14 months; MultipleLines: No phone service,Month-to-month,14
 6507-DTJZV,0.239,66.4,7.29,Contract: Month-to-month; tenure 13 months; StreamingMovies: Yes,Month-to-month,13
 9137-NOQKA,0.314,19.2,7.28,tenure 2 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,2
 6549-NNDYT,0.274,30.85,7.24,Contract: Month-to-month; tenure 13 months; MultipleLines: No phone service,Month-to-month,13
-3679-XASPY,0.311,19.45,7.22,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
-9374-YOLBJ,0.311,19.25,7.15,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+3679-XASPY,0.311,19.45,7.22,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+9374-YOLBJ,0.311,19.25,7.15,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 3162-ZJZFU,0.23,92.55,7.12,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,53
 4282-ACRXS,0.288,24.85,7.08,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,38
 4256-ZWTZI,0.247,51.0,7.06,tenure 5 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,5
 1698-XFZCI,0.226,107.75,7.02,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,61
-9103-CXVOK,0.307,19.75,7.0,tenure 1 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
+9103-CXVOK,0.307,19.75,7.0,tenure 1 month; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,1
 4075-WKNIU,0.235,73.35,6.97,tenure 0 months; StreamingTV: Yes; MultipleLines: Yes,Two year,0
 3589-PPVKW,0.252,44.4,6.97,Contract: Month-to-month; tenure 9 months; OnlineSecurity: No,Month-to-month,9
 7750-EYXWZ,0.24,60.65,6.93,tenure 12 months; PaymentMethod: Electronic check; MultipleLines: No phone service,One year,12
@@ -1470,25 +1470,25 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 1110-KYLGQ,0.226,108.25,6.77,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,63
 7134-MJPDY,0.227,102.85,6.74,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,66
 3584-WKTTW,0.225,111.55,6.73,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,51
-9629-NHXFW,0.304,19.4,6.7,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+9629-NHXFW,0.304,19.4,6.7,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 2075-RMJIK,0.246,49.4,6.67,tenure 5 months; Contract: Month-to-month; TechSupport: No,Month-to-month,5
 1559-DTODC,0.282,25.15,6.65,Contract: Month-to-month; MultipleLines: No phone service; OnlineSecurity: No,Month-to-month,19
 8198-RKSZG,0.231,80.45,6.65,Contract: Month-to-month; tenure 14 months; StreamingMovies: Yes,Month-to-month,14
 0811-GSDTP,0.269,30.15,6.61,Contract: Month-to-month; tenure 13 months; PaymentMethod: Electronic check,Month-to-month,13
 7722-CVFXN,0.226,105.2,6.61,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,54
-1423-BMPBQ,0.304,19.0,6.56,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+1423-BMPBQ,0.304,19.0,6.56,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 7285-KLOTR,0.231,78.85,6.54,tenure 12 months; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,12
 6599-GZWCM,0.233,74.65,6.53,InternetService: Fiber optic; tenure 13 months; OnlineSecurity: No,One year,13
 2792-VPPET,0.296,20.5,6.49,tenure 3 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,3
 5827-MWCZK,0.227,96.95,6.47,Contract: Month-to-month; InternetService: Fiber optic; StreamingTV: Yes,Month-to-month,56
-8267-KFGYD,0.294,21.05,6.46,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+8267-KFGYD,0.294,21.05,6.46,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 8979-CAMGB,0.226,102.1,6.41,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,64
 3195-TQDZX,0.296,20.25,6.41,tenure 3 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,3
 2676-OXPPQ,0.24,55.7,6.36,tenure 6 months; Contract: Month-to-month; TechSupport: No,Month-to-month,6
 6572-ADKRS,0.232,74.8,6.29,Contract: Month-to-month; InternetService: Fiber optic; OnlineSecurity: No,Month-to-month,46
 6143-JQKEA,0.246,45.8,6.25,Contract: Month-to-month; tenure 10 months; OnlineSecurity: No,Month-to-month,10
 9501-UKKNL,0.242,51.7,6.25,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,59
-5868-YTYKS,0.294,20.25,6.22,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+5868-YTYKS,0.294,20.25,6.22,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 8433-WPJTV,0.225,103.9,6.18,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,65
 3007-FDPEA,0.29,20.7,6.07,tenure 2 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,2
 8920-NAVAY,0.224,110.75,6.06,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,62
@@ -1496,8 +1496,8 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 5481-NTDOH,0.224,107.05,5.96,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,67
 7554-AKDQF,0.245,45.65,5.96,tenure 6 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,6
 6029-CSMJE,0.273,25.65,5.94,Contract: Month-to-month; MultipleLines: No phone service; OnlineSecurity: No,Month-to-month,17
-1724-IQWNM,0.294,19.3,5.92,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
-3308-MHOOC,0.294,19.2,5.89,tenure 1 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+1724-IQWNM,0.294,19.3,5.92,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
+3308-MHOOC,0.294,19.2,5.89,tenure 1 month; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,1
 2826-UWHIS,0.228,81.4,5.81,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,45
 8201-AAXCB,0.235,60.35,5.76,Contract: Month-to-month; PaymentMethod: Electronic check; StreamingTV: Yes,Month-to-month,25
 1600-DILPE,0.243,45.0,5.65,Contract: Month-to-month; tenure 12 months; OnlineSecurity: No,Month-to-month,12
@@ -1518,15 +1518,15 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 2957-JIRMN,0.225,84.45,5.12,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingTV: Yes,One year,62
 7402-PWYJJ,0.224,91.15,5.08,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,53
 8713-IGZSO,0.265,24.85,5.06,tenure 2 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,2
-2654-VBVPB,0.279,19.9,5.04,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+2654-VBVPB,0.279,19.9,5.04,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 5527-ACHSO,0.228,70.5,5.03,Contract: Month-to-month; tenure 11 months; StreamingMovies: Yes,Month-to-month,11
-6728-WYQBC,0.274,20.95,4.98,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+6728-WYQBC,0.274,20.95,4.98,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 9659-ZTWSM,0.221,107.35,4.84,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,66
-7310-EGVHZ,0.274,20.2,4.8,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+7310-EGVHZ,0.274,20.2,4.8,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 5402-HTOTQ,0.232,55.3,4.8,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: Yes,Month-to-month,16
-3717-OFRTN,0.274,19.75,4.69,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+3717-OFRTN,0.274,19.75,4.69,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 7074-STDCN,0.24,40.6,4.69,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,39
-1194-SPVSP,0.274,19.65,4.67,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+1194-SPVSP,0.274,19.65,4.67,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 2832-SCUCO,0.272,19.9,4.57,tenure 2 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,2
 9795-VOWON,0.26,24.35,4.56,tenure 7 months; MultipleLines: No phone service; OnlineSecurity: No,One year,7
 8963-JLGJT,0.231,55.9,4.47,tenure 3 months; Contract: Month-to-month; TechSupport: No,Month-to-month,3
@@ -1547,83 +1547,83 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 3345-JHUEO,0.264,20.2,4.03,tenure 4 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,4
 9821-BESNZ,0.219,104.25,3.98,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,66
 4396-KLSEH,0.264,19.85,3.96,tenure 4 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,4
-3090-QFUVD,0.262,20.3,3.95,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+3090-QFUVD,0.262,20.3,3.95,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 0701-TJSEF,0.224,68.25,3.94,Contract: Month-to-month; tenure 9 months; StreamingMovies: Yes,Month-to-month,9
 6728-VOIFY,0.22,96.0,3.91,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,63
 4123-FCVCB,0.223,75.85,3.89,tenure 12 months; StreamingMovies: Yes; StreamingTV: Yes,One year,12
-2542-HYGIQ,0.262,19.95,3.88,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+2542-HYGIQ,0.262,19.95,3.88,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 7103-IPXPJ,0.219,99.4,3.87,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,50
-8562-GHPPI,0.262,19.8,3.85,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+8562-GHPPI,0.262,19.8,3.85,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 1867-TJHTS,0.222,79.8,3.82,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,58
 1976-AZZPJ,0.239,34.2,3.81,tenure 7 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,7
 2923-ARZLG,0.262,19.7,3.8,tenure 0 months; PaperlessBilling: Yes; Partner: Yes,One year,0
-2576-HXMPA,0.262,19.55,3.8,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+2576-HXMPA,0.262,19.55,3.8,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 0222-CNVPT,0.23,48.8,3.8,Contract: Month-to-month; MultipleLines: No phone service; StreamingMovies: Yes,Month-to-month,52
-2220-IAHLS,0.262,19.4,3.77,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+2220-IAHLS,0.262,19.4,3.77,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 9873-MNDKV,0.232,44.65,3.76,Contract: Month-to-month; tenure 11 months; OnlineSecurity: No,Month-to-month,11
 2640-LYMOV,0.261,19.65,3.75,tenure 2 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,2
-2700-LUEVA,0.258,20.75,3.72,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-9708-KFDBY,0.258,20.55,3.69,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+2700-LUEVA,0.258,20.75,3.72,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+9708-KFDBY,0.258,20.55,3.69,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 2770-NSVDG,0.243,29.1,3.66,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,24
-7243-LCGGZ,0.255,20.9,3.51,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+7243-LCGGZ,0.255,20.9,3.51,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 7826-VVKWT,0.218,96.55,3.49,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,Two year,24
 8229-MYEJZ,0.227,51.2,3.47,Contract: Month-to-month; tenure 10 months; PaymentMethod: Electronic check,Month-to-month,10
-7926-IJOOU,0.258,19.3,3.46,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-9753-OYLBX,0.255,20.5,3.44,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+7926-IJOOU,0.258,19.3,3.46,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+9753-OYLBX,0.255,20.5,3.44,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 0523-VNGTF,0.227,50.5,3.44,Contract: Month-to-month; PaymentMethod: Electronic check; MultipleLines: No phone service,Month-to-month,52
 5133-VRSAB,0.241,29.35,3.43,tenure 8 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,8
-3727-JEZTU,0.255,20.4,3.42,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-2592-YKDIF,0.255,20.35,3.42,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+3727-JEZTU,0.255,20.4,3.42,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+2592-YKDIF,0.255,20.35,3.42,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 4851-BQDNX,0.219,85.05,3.41,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingTV: Yes,One year,40
-8974-OVACP,0.255,20.15,3.38,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-6654-QGBZZ,0.255,19.9,3.34,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-7878-RTCZG,0.255,19.9,3.34,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-1135-LMECX,0.255,19.85,3.33,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+8974-OVACP,0.255,20.15,3.38,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+6654-QGBZZ,0.255,19.9,3.34,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+7878-RTCZG,0.255,19.9,3.34,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+1135-LMECX,0.255,19.85,3.33,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 8715-KKTFG,0.217,103.3,3.31,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,61
-6124-ACRHJ,0.255,19.75,3.31,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-7721-DVEKZ,0.255,19.65,3.3,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-0970-QXPXW,0.255,19.65,3.3,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-8605-ITULD,0.255,19.55,3.28,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-2866-IKBTM,0.255,19.55,3.28,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-1905-OEILC,0.255,19.5,3.27,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-2111-DWYHN,0.251,21.1,3.23,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+6124-ACRHJ,0.255,19.75,3.31,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+7721-DVEKZ,0.255,19.65,3.3,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+0970-QXPXW,0.255,19.65,3.3,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+8605-ITULD,0.255,19.55,3.28,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+2866-IKBTM,0.255,19.55,3.28,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+1905-OEILC,0.255,19.5,3.27,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+2111-DWYHN,0.251,21.1,3.23,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 5709-LVOEQ,0.219,80.85,3.22,tenure 0 months; StreamingMovies: Yes; StreamingTV: Yes,Two year,0
-7302-ZHMHP,0.255,19.15,3.21,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-6569-KTMDU,0.255,19.1,3.21,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-4013-GUXND,0.251,20.8,3.18,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+7302-ZHMHP,0.255,19.15,3.21,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+6569-KTMDU,0.255,19.1,3.21,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+4013-GUXND,0.251,20.8,3.18,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 2272-JKMSI,0.216,110.8,3.16,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,62
-3976-NLDEZ,0.251,20.6,3.15,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-0673-IGUQO,0.251,20.45,3.13,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-2668-TZSPS,0.251,20.45,3.13,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-6579-JPICP,0.251,20.4,3.12,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-9122-UMROB,0.251,20.3,3.11,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-3590-TCXTB,0.251,20.35,3.11,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-2676-ISHSF,0.251,20.3,3.11,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-8203-XJZRC,0.251,20.25,3.1,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+3976-NLDEZ,0.251,20.6,3.15,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+0673-IGUQO,0.251,20.45,3.13,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+2668-TZSPS,0.251,20.45,3.13,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+6579-JPICP,0.251,20.4,3.12,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+9122-UMROB,0.251,20.3,3.11,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+3590-TCXTB,0.251,20.35,3.11,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+2676-ISHSF,0.251,20.3,3.11,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+8203-XJZRC,0.251,20.25,3.1,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 3808-HFKDE,0.228,44.35,3.09,Contract: Month-to-month; PaymentMethod: Electronic check; OnlineSecurity: No,Month-to-month,20
-6380-ARCEH,0.251,20.2,3.09,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-8048-DSDFQ,0.251,20.2,3.09,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-3247-MHJKM,0.251,20.2,3.09,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-8749-CLJXC,0.251,20.05,3.07,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-3030-ZKIWL,0.251,20.05,3.07,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-7096-UCLNH,0.251,20.05,3.07,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+6380-ARCEH,0.251,20.2,3.09,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+8048-DSDFQ,0.251,20.2,3.09,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+3247-MHJKM,0.251,20.2,3.09,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+8749-CLJXC,0.251,20.05,3.07,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+3030-ZKIWL,0.251,20.05,3.07,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+7096-UCLNH,0.251,20.05,3.07,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 7909-FIOIY,0.243,24.85,3.06,Contract: Month-to-month; MultipleLines: No phone service; OnlineSecurity: No,Month-to-month,19
-7698-YFGEZ,0.251,20.0,3.06,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+7698-YFGEZ,0.251,20.0,3.06,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 4672-FOTSD,0.221,67.25,3.06,Contract: Month-to-month; tenure 12 months; PaymentMethod: Electronic check,Month-to-month,12
-6286-SUUWT,0.251,19.95,3.05,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+6286-SUUWT,0.251,19.95,3.05,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 1410-RSCMR,0.22,71.35,3.04,tenure 7 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,7
-3930-ZGWVE,0.251,19.75,3.02,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-3785-NRHYR,0.251,19.65,3.01,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+3930-ZGWVE,0.251,19.75,3.02,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+3785-NRHYR,0.251,19.65,3.01,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 0909-SDHNU,0.236,29.8,2.99,tenure 7 months; Contract: Month-to-month; MultipleLines: No phone service,Month-to-month,7
-7601-WFVZV,0.251,19.55,2.99,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-8393-JMVMB,0.251,19.45,2.98,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+7601-WFVZV,0.251,19.55,2.99,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+8393-JMVMB,0.251,19.45,2.98,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 2475-MROZF,0.217,95.0,2.97,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,30
-1663-MHLHE,0.251,19.2,2.94,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+1663-MHLHE,0.251,19.2,2.94,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 9862-KJTYK,0.24,25.35,2.92,Contract: Month-to-month; MultipleLines: No phone service; OnlineSecurity: No,Month-to-month,19
-9441-QHEVC,0.251,19.1,2.92,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
-1015-OWJKI,0.251,19.05,2.92,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+9441-QHEVC,0.251,19.1,2.92,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
+1015-OWJKI,0.251,19.05,2.92,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 4430-YHXGG,0.24,25.45,2.89,tenure 4 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,4
-9975-SKRNR,0.251,18.9,2.89,tenure 1 months; Contract: Month-to-month; Dependents: No,Month-to-month,1
+9975-SKRNR,0.251,18.9,2.89,tenure 1 month; Contract: Month-to-month; Dependents: No,Month-to-month,1
 3097-PYWXL,0.248,19.95,2.86,tenure 4 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,4
 7993-NQLJE,0.219,75.1,2.83,Contract: Month-to-month; InternetService: Fiber optic; tenure 15 months,Month-to-month,15
 5780-INQIK,0.224,49.4,2.77,tenure 8 months; Contract: Month-to-month; PaymentMethod: Electronic check,Month-to-month,8
@@ -1642,7 +1642,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 5898-IGSLP,0.216,89.3,2.35,Contract: Month-to-month; InternetService: Fiber optic; PaymentMethod: Electronic check,Month-to-month,31
 3170-GWYKC,0.215,104.95,2.35,Contract: Month-to-month; InternetService: Fiber optic; StreamingMovies: Yes,Month-to-month,60
 2195-VVRJF,0.219,59.1,2.28,Contract: Month-to-month; StreamingMovies: Yes; senior citizen,Month-to-month,18
-6469-MRVET,0.239,20.2,2.26,tenure 1 months; PaymentMethod: Electronic check; PaperlessBilling: Yes,One year,1
+6469-MRVET,0.239,20.2,2.26,tenure 1 month; PaymentMethod: Electronic check; PaperlessBilling: Yes,One year,1
 6473-ULUHT,0.216,84.9,2.26,Contract: Month-to-month; PaymentMethod: Electronic check; StreamingMovies: Yes,Month-to-month,16
 8190-ZTQFB,0.22,51.35,2.17,PaymentMethod: Electronic check; MultipleLines: No phone service; StreamingMovies: Yes,One year,41
 8980-WQFWL,0.218,62.1,2.17,Contract: Month-to-month; PaymentMethod: Electronic check; StreamingMovies: Yes,Month-to-month,35
@@ -1652,7 +1652,7 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 7409-JURKQ,0.213,111.8,2.03,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,53
 5325-UWTWJ,0.214,90.55,2.0,Contract: Month-to-month; InternetService: Fiber optic; MultipleLines: Yes,Month-to-month,31
 4350-ZTLPI,0.213,108.95,1.98,InternetService: Fiber optic; StreamingMovies: Yes; StreamingTV: Yes,One year,53
-9962-BFPDU,0.236,20.05,1.98,tenure 1 months; Contract: Month-to-month; Partner: Yes,Month-to-month,1
+9962-BFPDU,0.236,20.05,1.98,tenure 1 month; Contract: Month-to-month; Partner: Yes,Month-to-month,1
 7856-GANIL,0.214,98.7,1.96,InternetService: Fiber optic; StreamingTV: Yes; senior citizen,One year,45
 5136-RGMZO,0.216,71.05,1.94,Contract: Month-to-month; PaymentMethod: Electronic check; StreamingTV: Yes,Month-to-month,31
 9277-JOOMO,0.23,24.6,1.93,tenure 3 months; Contract: Month-to-month; MultipleLines: Yes,Month-to-month,3
@@ -1666,11 +1666,11 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 5066-GFJMM,0.232,19.9,1.7,tenure 3 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,3
 3629-WEAAM,0.216,64.1,1.7,tenure 8 months; Contract: Month-to-month; StreamingMovies: Yes,Month-to-month,8
 1803-BGNBD,0.217,54.3,1.67,Contract: Month-to-month; tenure 12 months; PaymentMethod: Electronic check,Month-to-month,12
-0247-SLUJI,0.232,19.7,1.67,tenure 1 months; Contract: Month-to-month; Partner: Yes,Month-to-month,1
+0247-SLUJI,0.232,19.7,1.67,tenure 1 month; Contract: Month-to-month; Partner: Yes,Month-to-month,1
 6184-DYUOB,0.232,19.6,1.67,tenure 3 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,3
 8263-OKETD,0.215,68.9,1.66,Contract: Month-to-month; StreamingMovies: Yes; MultipleLines: Yes,Month-to-month,20
 1135-HIORI,0.212,111.45,1.65,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,64
-3373-YZZYM,0.232,19.2,1.63,tenure 1 months; Contract: Month-to-month; Partner: Yes,Month-to-month,1
+3373-YZZYM,0.232,19.2,1.63,tenure 1 month; Contract: Month-to-month; Partner: Yes,Month-to-month,1
 8791-GFXLZ,0.218,49.05,1.63,Contract: Month-to-month; tenure 12 months; OnlineSecurity: No,Month-to-month,12
 0463-WZZKO,0.23,20.75,1.61,tenure 3 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,3
 4452-QIIEB,0.218,43.9,1.59,tenure 7 months; Contract: Month-to-month; OnlineSecurity: No,Month-to-month,7
@@ -1683,11 +1683,11 @@ customerID,churn_probability,monthly_charges,expected_value_of_offer,top_reasons
 1596-OQSPS,0.216,51.1,1.46,Contract: Month-to-month; tenure 11 months; PaymentMethod: Electronic check,Month-to-month,11
 2303-PJYHN,0.229,19.85,1.46,tenure 2 months; Contract: Month-to-month; Dependents: No,Month-to-month,2
 4524-QCSSM,0.217,44.65,1.38,Contract: Month-to-month; MultipleLines: No phone service; StreamingMovies: Yes,Month-to-month,26
-3645-DEYGF,0.227,20.75,1.38,tenure 1 months; Contract: Month-to-month,Month-to-month,1
+3645-DEYGF,0.227,20.75,1.38,tenure 1 month; Contract: Month-to-month,Month-to-month,1
 2393-DIVAI,0.227,20.0,1.34,tenure 3 months; Contract: Month-to-month; PaperlessBilling: Yes,Month-to-month,3
-2812-SFXMJ,0.227,20.05,1.33,tenure 1 months; Contract: Month-to-month,Month-to-month,1
-4291-HPAXL,0.227,19.85,1.32,tenure 1 months; Contract: Month-to-month,Month-to-month,1
-0927-CNGRH,0.227,19.55,1.3,tenure 1 months; Contract: Month-to-month,Month-to-month,1
+2812-SFXMJ,0.227,20.05,1.33,tenure 1 month; Contract: Month-to-month,Month-to-month,1
+4291-HPAXL,0.227,19.85,1.32,tenure 1 month; Contract: Month-to-month,Month-to-month,1
+0927-CNGRH,0.227,19.55,1.3,tenure 1 month; Contract: Month-to-month,Month-to-month,1
 1371-DWPAZ,0.214,56.05,1.24,tenure 0 months; MultipleLines: No phone service; StreamingTV: Yes,Two year,0
 9833-TGFHX,0.212,97.1,1.24,InternetService: Fiber optic; PaymentMethod: Electronic check; StreamingMovies: Yes,One year,42
 6281-FKEWS,0.215,49.05,1.23,PaymentMethod: Electronic check; MultipleLines: No phone service; StreamingMovies: Yes,One year,44

@@ -155,7 +155,7 @@ elif page == "Customer risk lookup":
             rows.append({"Contract": contract,
                          "Churn probability %": round(final_model.predict_proba(alt)[0, 1] * 100, 1)})
         what_if = pd.DataFrame(rows).set_index("Contract")
-        st.dataframe(what_if)
+        st.dataframe(what_if.style.format("{:.0f}%"))
         current = customer["Contract"]
         best = what_if["Churn probability %"].idxmin()
         if best != current:
@@ -202,7 +202,7 @@ else:
         realised = pd.DataFrame({name: {"Targeted": int(m.sum()),
                                         "Net value ($)": round(campaign_value(y_test, charges, m, a))}
                                  for name, m in strategies.items()}).T
-        st.dataframe(realised)
+        st.dataframe(realised.style.format({"Targeted": "{:,}", "Net value ($)": "${:,.0f}"}))
         st.caption(f"Realised value on {len(y_test):,} test customers the model never saw in training, "
                    "using their actual churn outcomes.")
     with right:
@@ -220,6 +220,9 @@ else:
 
     st.subheader("Target list")
     targets = target_list(final_model, df[df["Churned"] == 0], a)
-    st.dataframe(targets.head(200))
+    st.dataframe(targets.head(200).style.format({"churn_probability": "{:.0%}",
+                                                 "monthly_charges": "${:.2f}",
+                                                 "expected_value_of_offer": "${:.2f}"}),
+                 hide_index=True)
     st.download_button("Download full target list (CSV)", targets.to_csv(index=False).encode(),
                        file_name="retention_targets.csv", mime="text/csv")
